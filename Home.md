@@ -71,9 +71,8 @@ rospack list-names | grep tms
 * TMS-DEV : TMS DEVelop tool
 
 
-![architecture](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/98b813f85f/architecture.png)
-
-![node](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/b9b0be1a72/node.png)
+[[images/architecture.png]]
+[[images/node.png]]
 
 ## tms_ur (0,0) : User Request 
 
