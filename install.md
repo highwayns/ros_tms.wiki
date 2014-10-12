@@ -201,6 +201,7 @@ make (or add option like "make -j4 -l4")
 
 ```sh
 cd ~/catkin_ws/src/ros_tms/dependency
+wget http://robots.mobilerobots.com/ARIA/download/current/libaria-java_2.8.1+ubuntu12+gcc4.6_amd64.deb
 sudo dpkg -i libaria_2.8.1+ubuntu12+gcc4.6_amd64.deb
 ```
 
