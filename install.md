@@ -174,6 +174,7 @@ cd ~/catkin_ws/src/ros_tms/dependency
 
 ```sh
 cd ~/catkin_ws/src/ros_tms/dependency
+wget http://choreonoid.org/_downloads/choreonoid-1.4.0.zip
 unzip choreonoid-1.4.0.zip -d ~/
 mv ~/choreonoid-1.4.0 ~/choreonoid
 ```
