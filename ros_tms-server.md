@@ -180,7 +180,7 @@ ssh-add ~/.ssh/id_rsa
 
 ```sh
 cd ~/catkin_ws/src/
-git clone ssh://git@orion.ait.kyushu-u.ac.jp:55928/HRSG/ros_tms.git
+git clone https://github.com/irvs/ros_tms.git
 ```
 
 ## 4. Dependencies
