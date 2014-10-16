@@ -179,6 +179,7 @@ ssh-add ~/.ssh/id_rsa
 ### Cloning
 
 ```sh
+cd ~/catkin_ws/src/
 git clone ssh://git@orion.ait.kyushu-u.ac.jp:55928/HRSG/ros_tms.git
 ```
 
