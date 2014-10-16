@@ -161,7 +161,7 @@ sudo apt-get install git
 
 ```sh
 git config --global user.name "Manager"
-git config --global user.email pyo@irvs.ait.kyushu-u.ac.jp
+git config --global user.email MANAGER_EMAIL@irvs.ait.kyushu-u.ac.jp
 git config --global push.default simple
 git config --global --add color.ui true
 git config --global --list
@@ -171,7 +171,7 @@ git config --global --list
 [Generating SSH keys - GitHub Help](https://help.github.com/articles/generating-ssh-keys/)  
 Add the generated SSH key to the manager's GitHub account
 ```sh
-ssh-keygen -t rsa -C "pyo@irvs.ait.kyushu-u.ac.jp"
+ssh-keygen -t rsa -C "MANAGER_EMAIL@irvs.ait.kyushu-u.ac.jp"
 cat ~/.ssh/id_rsa.pub
 ssh-add ~/.ssh/id_rsa
 ```
@@ -179,7 +179,7 @@ ssh-add ~/.ssh/id_rsa
 ### Cloning
 
 ```sh
-
+git clone ssh://git@orion.ait.kyushu-u.ac.jp:55928/HRSG/ros_tms.git
 ```
 
 ## 4. Dependencies
