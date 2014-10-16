@@ -1,3 +1,6 @@
+install
+
+```sh
 sudo apt-get install libftdi-dev
 sudo apt-get install libsdl-image1.2-dev
 
@@ -13,3 +16,4 @@ git clone https://github.com/ros-planning/navigation.git
 rm -r ~/catkin_ws/src/kobuki/kobuki_auto_docking
 
 cm
+```
