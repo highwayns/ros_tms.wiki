@@ -2,14 +2,14 @@
 
 ~~今はROS−Indigo版のパッケージが無いためgit cloneで前のパッケージを持ってくる~~
 
-Indigo版のパッケージが出ました
+* Indigo版のパッケージが出たためapt-getコマンドで入手できる
 
 ```sh
 sudo apt-get install ros-indigo-velodyne
 cm
 ```
 
-catkin_makeが通らない場合は更に以下のパッケージをインストールする
+* catkin_makeが通らない場合は更に以下のパッケージをインストールする
 
 ```sh
 sudo apt-get install libpcap-dev
@@ -66,6 +66,6 @@ rosrun rviz rviz -f velodyne
 * "displays" > "Add" > "Point Cloud2" > "OK"
 * "Point Cloud2"'s "Topic" field = "/velodyne_points"
 
-※usb2lanのLANアダプタを使用している場合、実行中にルーティング設定が消える事がある。その場合sudo route add 192.168.1.201 eth1をやりなおす
+* usb2lanのLANアダプタを使用している場合、実行中にルーティング設定が消える事がある。その場合sudo route add 192.168.1.201 eth1をやりなおす
 
 ![velodyneofsmartpal](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/857eaaa56f/velodyneofsmartpal.png)
