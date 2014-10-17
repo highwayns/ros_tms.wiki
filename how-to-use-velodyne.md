@@ -1,10 +1,10 @@
 # 1.Velodyneのパッケージのインストール
 
-今はROS−Indigo版のパッケージが無いためgit cloneで前のパッケージを持ってくる
+~~今はROS−Indigo版のパッケージが無いためgit cloneで前のパッケージを持ってくる~~
 
 ```sh
-cs (cd ~/catkin_ws/src)
-git clone https://github.com/ros-drivers/velodyne.git
+~~cs (cd ~/catkin_ws/src)~~
+~~git clone https://github.com/ros-drivers/velodyne.git~~
 ```
 
 catkin_makeが通らない場合は更に以下のパッケージをインストールする
