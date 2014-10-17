@@ -19,7 +19,8 @@ sudo apt-get install libpcap-dev
 
 1) 付属のアダプタでLIDARの電源を入れる
 
-2) PCにEthernetポートを追加する (usb2lanのLANアダプタを使用う) 
+2) PCにEthernetポートを追加する
+* USB3.0-Ethernetアダプタを使用して接続すると不具合が起きる事がある(後述)
 
 3) LIDARをPCのEthernetポートにつなげる 
 
@@ -65,7 +66,8 @@ rosrun rviz rviz -f velodyne
 ```
 * "displays" > "Add" > "Point Cloud2" > "OK"
 * "Point Cloud2"'s "Topic" field = "/velodyne_points"
+* 点群データが表示されれば成功
 
-* usb2lanのLANアダプタを使用している場合、実行中にルーティング設定が消える事がある。その場合sudo route add 192.168.1.201 eth1をやりなおす
+* USB3.0-Ethernetアダプタを使用している場合、途中でルーティング設定が消える事がある。その場合sudo route add 192.168.1.201 eth0をやりなおす
 
 ![velodyneofsmartpal](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/857eaaa56f/velodyneofsmartpal.png)
