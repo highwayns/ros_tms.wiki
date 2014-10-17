@@ -61,7 +61,6 @@ rosrun rviz rviz -f velodyne
 * "displays" > "Add" > "Point Cloud2" > "OK"
 * "Point Cloud2"'s "Topic" field = "/velodyne_points"
 
-※usb2lanのLANアダプタを使用している場合、途中でルーティング設定が消える事がある
-　その場合sudo route add 192.168.1.201 eth1をやりなおす
+※usb2lanのLANアダプタを使用している場合、実行中にルーティング設定が消える事がある。その場合sudo route add 192.168.1.201 eth1をやりなおす
 
 ![velodyneofsmartpal](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/857eaaa56f/velodyneofsmartpal.png)
