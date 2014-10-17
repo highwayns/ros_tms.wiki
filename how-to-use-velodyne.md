@@ -44,6 +44,7 @@ sudo route add 192.168.1.201 eth0
 6) Calibration
 
 * 32db.xmlはVelodyne付属のキャリブレーション用ファイルである
+* 32db.xmlから32db.yamlを生成する
 ```sh
 cd
 cp ~/catkin_ws/src/ros_tms/dependency/32db.xml .
