@@ -6,6 +6,7 @@ Indigo版のパッケージが出ました
 
 ```sh
 sudo apt-get install ros-indigo-velodyne
+cm
 ```
 
 catkin_makeが通らない場合は更に以下のパッケージをインストールする
