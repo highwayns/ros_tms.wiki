@@ -54,7 +54,7 @@ sudo ifconfig eth1 192.168.3.100
 sudo route add 192.168.1.201 eth1
 roslaunch velodyne_pointcloud 32e_points.launch calibration:=/home/YOUR-PC-NAME/32db.yaml
 ```
-
+Rvizを起動する
 ```sh
 rosrun rviz rviz -f velodyne
 ```
