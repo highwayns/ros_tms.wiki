@@ -29,7 +29,7 @@ sudo apt-get install libpcap-dev
 ```sh
 sudo ifconfig eth0 192.168.3.100
 ```
-* SmartPal5のVelodyneはethernetポートに繋げているためeth0である、この項ではeth0で表記する
+* SmartPal5のVelodyneはEthernetポートに繋げているためeth0である、この項ではeth0で表記する
 * USB3.0-EthernetアダプタでUSB接続している場合は基本eth1になる
 * 他のデバイスを繫いでいた場合はeth2以上にもなるためifconfigで確認すると良い
 
@@ -50,16 +50,16 @@ cp ~/catkin_ws/src/ros_tms/dependency/32db.xml .
 rosrun velodyne_pointcloud gen_calibration.py 32db.xml
 ```
 
-* ex) YOUR-PC-NAME = box03
-
 # 3.Test：生データを確認する
 
 * IP、ルーティングの設定をする
 ```sh
-sudo ifconfig eth1 192.168.3.100
+sudo ifconfig eth0 192.168.3.100
 sudo route add 192.168.1.201 eth0
-roslaunch velodyne_pointcloud 32e_points.launch calibration:=/home/YOUR-PC-NAME/32db.yaml
+roslaunch velodyne_pointcloud 32e_points.launch calibration:=/home/[YOUR-PC-NAME]/32db.yaml
 ```
+* ex) [YOUR-PC-NAME] = box03
+
 * RVizを起動する
 ```sh
 rosrun rviz rviz -f velodyne
@@ -69,5 +69,6 @@ rosrun rviz rviz -f velodyne
 * 点群データが表示されれば成功
 
 * USB3.0-Ethernetアダプタを使用している場合、途中でルーティング設定が消える事がある。その場合sudo route add 192.168.1.201 eth0をやりなおす
+* それでも復帰しなければsudo ifconfig eth0 192.168.3.100もやり直す
 
 ![velodyneofsmartpal](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/857eaaa56f/velodyneofsmartpal.png)
