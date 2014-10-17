@@ -1,10 +1,10 @@
 # 1.Velodyneのパッケージのインストール
 
 ~~今はROS−Indigo版のパッケージが無いためgit cloneで前のパッケージを持ってくる~~
+Indigo版のパッケージが出ました
 
 ```sh
-~~cs (cd ~/catkin_ws/src)~~
-~~git clone https://github.com/ros-drivers/velodyne.git~~
+sudo apt-get install ros-indigo-velodyne
 ```
 
 catkin_makeが通らない場合は更に以下のパッケージをインストールする
@@ -43,7 +43,6 @@ sudo route add 192.168.1.201 eth1
 cd
 cp ~/catkin_ws/src/ros_tms/dependency/32db.xml .
 rosrun velodyne_pointcloud gen_calibration.py 32db.xml
-roslaunch velodyne_pointcloud 32e_points.launch calibration:=/home/YOUR-PC-NAME/32db.yaml
 ```
 
 * ex) YOUR-PC-NAME = box03
@@ -61,5 +60,8 @@ rosrun rviz rviz -f velodyne
 ```
 * "displays" > "Add" > "Point Cloud2" > "OK"
 * "Point Cloud2"'s "Topic" field = "/velodyne_points"
+
+※usb2lanのLANアダプタを使用している場合、途中でルーティング設定が消える事がある
+　その場合sudo route add 192.168.1.201 eth1をやりなおす
 
 ![velodyneofsmartpal](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/857eaaa56f/velodyneofsmartpal.png)
