@@ -19,28 +19,30 @@ sudo apt-get install libpcap-dev
 
 1) 付属のアダプタでLIDARの電源を入れる
 
-2) PCにEthernetポートを追加する (usb2lanのLANアダプタを使用，eth1として扱う) 
+2) PCにEthernetポートを追加する (usb2lanのLANアダプタを使用う) 
 
 3) LIDARをPCのEthernetポートにつなげる 
 
 4) IPを192.168.3.xの範囲でそのポートに割り当てる
 
 ```sh
-sudo ifconfig eth1 192.168.3.100
+sudo ifconfig eth0 192.168.3.100
 ```
-
-* eth1は外付けUSB2Ethernetデバイスを使える
+* SmartPal5のVelodyneはethernetポートに繋げているためeth0である、この項ではeth0で表記する
+* USB3.0-EthernetアダプタでUSB接続している場合は基本eth1になる
+* 他のデバイスを繫いでいた場合はeth2以上にもなるためifconfigで確認すると良い
 
 5) LIDARのIPアドレスを割り当てる
 
 ```sh
-sudo route add 192.168.1.201 eth1
+sudo route add 192.168.1.201 eth0
 ```
 
-* 192.168.1.201はVelodyneのデフォルトIPである．
+* 192.168.1.201はVelodyneのデフォルトIPである
 
 6) Calibration
 
+* 32db.xmlはVelodyne付属のキャリブレーション用ファイルである
 ```sh
 cd
 cp ~/catkin_ws/src/ros_tms/dependency/32db.xml .
@@ -51,12 +53,13 @@ rosrun velodyne_pointcloud gen_calibration.py 32db.xml
 
 # 3.Test：生データを確認する
 
+* IP、ルーティングの設定をする
 ```sh
 sudo ifconfig eth1 192.168.3.100
-sudo route add 192.168.1.201 eth1
+sudo route add 192.168.1.201 eth0
 roslaunch velodyne_pointcloud 32e_points.launch calibration:=/home/YOUR-PC-NAME/32db.yaml
 ```
-Rvizを起動する
+* RVizを起動する
 ```sh
 rosrun rviz rviz -f velodyne
 ```
