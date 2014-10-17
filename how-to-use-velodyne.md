@@ -57,6 +57,10 @@ rosrun velodyne_pointcloud gen_calibration.py 32db.xml
 ```sh
 sudo ifconfig eth0 192.168.3.100
 sudo route add 192.168.1.201 eth0
+```
+*　32db.yamlのパスを指定し、pointcloudを生成するlaunchファイルを起動させる
+* このファイルを起動させるとvelodyne_pointsというトピックからPointCloud2型のデータが配信(Publish)される
+```sh
 roslaunch velodyne_pointcloud 32e_points.launch calibration:=/home/[YOUR-PC-NAME]/32db.yaml
 ```
 * ex) [YOUR-PC-NAME] = box03
