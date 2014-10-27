@@ -50,4 +50,5 @@ DEF book_blue Humanoid {
               shininess 0.2011719
               transparency 0.0
             }
-          }```
+          }
+```
