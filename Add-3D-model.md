@@ -39,7 +39,7 @@ DEF book_blue Humanoid {
     version "1.1"
 }
 ```
-* 色を変えたいときは****.wrlの以下の部分を編集、(このみの色のオブジェクトからコピペ)
+* 色を変えたいときは****.wrlの以下の部分を編集、(好みの色のオブジェクトからコピペ)
 ```
           appearance Appearance {
             material DEF MA_Material_003 Material {
