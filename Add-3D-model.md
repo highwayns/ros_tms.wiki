@@ -9,7 +9,7 @@
 * 適当にbook_blue_hrp.wrlとかをコピペしてきて[新ファイル名]_hrp.wrlに変更。
 * その後テキストエディタで開いて
 * ↓みたいな部分の"book_blue"の部分を全部"[新しいファイル名]"に変更
-`
+```
 DEF book_blue Humanoid {
     humanoidBody [
         DEF root Joint {
@@ -38,7 +38,7 @@ DEF book_blue Humanoid {
     name "book_blue"
     version "1.1"
 }
-`
+```
 * 色を変えたいときは****.wrlの以下の部分を編集、(このみの色のオブジェクトからコピペ)
 `          appearance Appearance {
             material DEF MA_Material_003 Material {
