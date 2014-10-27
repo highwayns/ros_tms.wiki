@@ -167,10 +167,10 @@ cd ~/catkin_ws/src/ros_tms/dependency
 ./install_dependencies_pkg.sh
 ```
 
-# 5. Install the [choreonoid 1.4](http://choreonoid.org/) and [graspPlugin](http://choreonoid.org/GraspPlugin/)
+# 5. Install the [choreonoid 1.4](http://choreonoid.org/) and [graspPlugin](http://choreonoid.org/GraspPlugin/i/en)
 
 
-### 5.1 Extract the compressed [choreonoid 1.4](http://choreonoid.org/ja/) files
+### 5.1 Install the [choreonoid 1.4](http://choreonoid.org/)
 
 ```sh
 cd ~/catkin_ws/src/ros_tms/dependency
@@ -179,7 +179,7 @@ unzip choreonoid-1.4.0.zip -d ~/
 mv ~/choreonoid-1.4.0 ~/choreonoid
 ```
 
-### 5.2 Extract the compressed [graspPlugin](http://choreonoid.org/GraspPlugin/i/?q=ja) files
+### 5.2 Install the [graspPlugin](http://choreonoid.org/GraspPlugin/i/en)
 
 ```sh
 cd ~/catkin_ws/src/ros_tms/dependency
