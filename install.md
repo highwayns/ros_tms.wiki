@@ -182,7 +182,9 @@ mv ~/choreonoid-1.4.0 ~/choreonoid
 ### 5.2 Extract the compressed [graspPlugin](http://choreonoid.org/GraspPlugin/i/?q=ja) files
 
 ```sh
-tar -xvzf graspPlugin.tar.gz -C ~/choreonoid/extplugin
+cd ~/catkin_ws/src/ros_tms/dependency
+wget http://choreonoid.org/GraspPlugin/i/sites/default/files/graspPlugin-1.4-ros-tms.zip
+unzip graspPlugin-1.4-ros-tms.zip -d ~/choreonoid/extplugin
 ```
 
 ### 5.3 make the choreonoid and graspPlugin
@@ -202,8 +204,8 @@ make (or add option like "make -j4 -l4")
 
 ```sh
 cd ~/catkin_ws/src/ros_tms/dependency
-wget http://robots.mobilerobots.com/ARIA/download/current/libaria-java_2.8.1+ubuntu12+gcc4.6_amd64.deb
-sudo dpkg -i libaria_2.8.1+ubuntu12+gcc4.6_amd64.deb
+wget http://robots.mobilerobots.com/ARIA/download/current/libaria_2.8.1+ubuntu12+gcc4.6_amd64.debs
+sudo dpkg -i libaria_2.8.1+ubuntu12+gcc4.6_amd64.debs
 ```
 
 # 7. Run the catkin_make
