@@ -40,7 +40,8 @@ DEF book_blue Humanoid {
 }
 ```
 * 色を変えたいときは****.wrlの以下の部分を編集、(このみの色のオブジェクトからコピペ)
-```          appearance Appearance {
+```
+          appearance Appearance {
             material DEF MA_Material_003 Material {
               diffuseColor 0.94902 0.94902 0.94902
               ambientIntensity 0.0666667
