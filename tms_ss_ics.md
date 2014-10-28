@@ -128,4 +128,4 @@ ics_object_data (since 2013/8/7)
 |||200=...|0.0(mm)|0.0(mm)|0.0(mm)|0(degree)|0.0(g)|31=person1|0=not exist|
 
 
-![object_in_environment](http://orion.ait.kyushu-u.ac.jp/ros-tms/wiki_images/raw/master/tms_db/object_in_environment.png)
+[[images/object_in_environment.png]]

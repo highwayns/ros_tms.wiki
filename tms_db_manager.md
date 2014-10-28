@@ -22,10 +22,10 @@ roslaunch tms_db_manager tms_db_manager.launch
 
 # Design
 
-![manager](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/0d645bd873/manager.png)
+[[images/manager.png]]
 
 # Command (service call)
 
-![table](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/3ddb154000/table.png)
+[[images/table.png]]
 
 :fearful_face: SID = 100000

@@ -14,7 +14,7 @@ Vicon Tracker is a powerful object tracking solution providing unrivaled data ac
 * Quadcopter
 * Glasses
 
-![vicon_camera_location](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/7ff07e8d8f/vicon_camera_location.png)
+[[images/vicon_camera_location.png]]
 
   
 # 3. キャリブレーション
@@ -79,7 +79,7 @@ Vicon Tracker上のオブジェクトとしてトラッキングさせるため�
   
 オブジェクトの作成は完了．  
 
-![object](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/33f65a1a2b/object.png)
+[[images/object.png]]
 
 ### 4.4 オブジェクトの編集
 

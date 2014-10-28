@@ -228,4 +228,4 @@ cd ~/choreonoid
 bin/choreonoid 
 ```
 
-![140717scene](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/cd9abd45d6/140717scene.png)
+[[images/140717scene.png]]

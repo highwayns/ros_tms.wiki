@@ -14,7 +14,7 @@ rosrun tms_dev_viewer tms_viewer
 ```
 
 voronoi_path
-![20140717093104](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/8b12e71bfd/20140717093104.png)
+[[images/20140717093104.png]]
 
 
 # 1.rps_checker
@@ -69,8 +69,8 @@ rps_checker/MAP/use_collision_map.csv
 
 912の実験環境モデルと，それに対して10cm幅で作成した環境地図を以下に示す．
 
-![140717scene2](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/338d01883b/140717scene2.png)
-![map](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/f9f6c93998/map.png)
+[[images/140717scene2.png]]
+[[images/map.png]]
 
 ## 1-2.rps_map_checker
 
@@ -127,7 +127,7 @@ rosrun tms_rp_rps_planner rps_goal_planner
 
 give_obj_pos
 
-![give_obj_pos](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/1d40793e23/give_obj_pos.png)
+[[images/give_obj_pos.png]]
 
 
 ## 2-2.rps_voronoi_path_planner
@@ -157,7 +157,7 @@ rosrun tms_rp_rps_planner rps_voronoi_path_planner
 
 voronoi_path
 
-![voronoi_path](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/4eeeba0d3c/voronoi_path.png)
+[[images/voronoi_path.png]]
 
 ## 2-3.rps_path_planner
 ※主にrps_voronoi_path_plannerを利用すること！
@@ -214,7 +214,7 @@ rosrun tms_rp_rps_planner rps_push_wagon_path_planner
 
 wagon_path
 
-![wagon_path](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/98cfa725eb/wagon_path.png)
+[[images/wagon_path.png]]
 
 
 # 3.rps_commander

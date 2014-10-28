@@ -354,4 +354,4 @@ http://dev.mysql.com/doc/refman/5.6/en/index.html
 
 # Object 25 
 
-![object_in_environment](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/0dc3d912d2/object_in_environment.png)
+[[images/object_in_environment.png]]

@@ -268,7 +268,7 @@ geometry_msgs/Pose2D wagon
 
 ### 2.1.3. 実行結果
 
-![wagon_gripper](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/3c51785d44/wagon_gripper.png)
+[[images/wagon_gripper.png]]
 
 ## 2.2. ワゴン内の物品検出 
 
@@ -302,7 +302,7 @@ geometry_msgs/PoseArray objects
 
 ### 2.2.3. 実行結果
 
-![wagon_object](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/7071a3f8ec/wagon_object.png)
+[[images/wagon_object.png]]
 
 ## 2.3. 平面上(テーブル上，床上)の円筒形物品検出 
 

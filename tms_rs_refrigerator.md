@@ -33,5 +33,5 @@ int32 result     // 0: failure, 1: Success
 
 3.Click the button.
 
-![autodoor](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/ae56e7351b/autodoor.png)
-![autodoor1](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/808b2ff1bc/autodoor1.png)
+[[images/autodoor.png]]
+[[images/autodoor1.png]]

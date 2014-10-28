@@ -77,4 +77,4 @@ rosrun rviz rviz -f velodyne
 * USB3.0-Ethernetアダプタを使用している場合、途中でルーティング設定が消え、データが送られて来なくなる事がある。その場合sudo route add 192.168.1.201 eth0をやりなおす
 * それでも復帰しなければsudo ifconfig eth0 192.168.3.100もやり直す
 
-![velodyneofsmartpal](http://orion.ait.kyushu-u.ac.jp/uploads/HRSG/ros_tms/857eaaa56f/velodyneofsmartpal.png)
+[[images/velodyneofsmartpal.png]]
