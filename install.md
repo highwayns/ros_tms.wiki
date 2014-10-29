@@ -128,17 +128,17 @@ sudo apt-get install git
 ## Git Default Setting
 
 ```sh
-git config --global user.name "YOUR NAME"
-git config --global user.email YOUREMAIL@irvs.ait.kyushu-u.ac.jp
+git config --global user.name  YOUR_NAME
+git config --global user.email YOUR_EMAIL
 git config --global push.default simple
 git config --global --add color.ui true
 git config --global --list
 ```
 
-:high_voltage_sign: Don`t forget the SSH Keys! Read here! >> http://orion.ait.kyushu-u.ac.jp/help/ssh/ssh.md
+:high_voltage_sign: Don`t forget the SSH Keys!
 
 ```sh
-ssh-keygen -t rsa -C "$your_email"
+ssh-keygen -t rsa -C YOUR_EMAIL
 cat ~/.ssh/id_rsa.pub
 ssh-add ~/.ssh/id_rsa
 ```
@@ -146,13 +146,13 @@ ssh-add ~/.ssh/id_rsa
 :high_voltage_sign: Use it if you used private PC.
 ```sh
 cd ~/catkin_ws/src/
-git clone ssh://git@orion.ait.kyushu-u.ac.jp:55928/HRSG/ros_tms.git
+git clone git@github.com:irvs/ros_tms.git
 ```
 
 :high_voltage_sign: Use it if you used public PC.
 ```sh
 cd ~/catkin_ws/src/
-git clone http://orion.ait.kyushu-u.ac.jp/HRSG/ros_tms.git
+git clone https://github.com/irvs/ros_tms.git
 ```
 
 
