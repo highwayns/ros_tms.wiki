@@ -173,7 +173,7 @@ cd ~/catkin_ws/src/ros_tms/dependency
 ### 5.1 Install the [choreonoid 1.4](http://choreonoid.org/)
 
 ```sh
-cd ~/catkin_ws/src/ros_tms/dependency
+cd ~/
 wget http://choreonoid.org/_downloads/choreonoid-1.4.0.zip
 unzip choreonoid-1.4.0.zip -d ~/
 mv ~/choreonoid-1.4.0 ~/choreonoid
@@ -182,7 +182,7 @@ mv ~/choreonoid-1.4.0 ~/choreonoid
 ### 5.2 Install the [graspPlugin](http://choreonoid.org/GraspPlugin/i/en)
 
 ```sh
-cd ~/catkin_ws/src/ros_tms/dependency
+cd ~/
 wget http://choreonoid.org/GraspPlugin/i/sites/default/files/graspPlugin-1.4-ros-tms.zip
 unzip graspPlugin-1.4-ros-tms.zip -d ~/choreonoid/extplugin
 ```
@@ -203,7 +203,7 @@ make (or add option like "make -j4 -l4")
 # 6. Install the [ARIA lib](http://robots.mobilerobots.com/wiki/ARIA)
 
 ```sh
-cd ~/catkin_ws/src/ros_tms/dependency
+cd ~/
 wget http://robots.mobilerobots.com/ARIA/download/current/libaria_2.8.1+ubuntu12+gcc4.6_amd64.debs
 sudo dpkg -i libaria_2.8.1+ubuntu12+gcc4.6_amd64.debs
 ```
