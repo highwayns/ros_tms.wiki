@@ -4,12 +4,6 @@
 
 ```sh
 roslaunch tms_db_manager tms_db_manager.launch 
-
-rosrun tms_rp_rps_checker rps_map_publisher
-rosrun tms_rp_rps_planner rps_voronoi_path_planner
-rosrun tms_rp_rps_planner rps_path_planner 
-
-rosrun tms_dev_viewer tms_viewer
 ```
 
 * Simulationの場合
@@ -27,8 +21,8 @@ rosrun tms_rc_smartpal_control smartpal_control
 ### choreonoidとtms_rp_actionの起動
 
 ```sh
-cd ~/choreonoid
-bin/choreonoid 
+cd ~/choreonoid/bin/
+choreonoid 
 ```
 
 ### Choreonoidのバーの説明
