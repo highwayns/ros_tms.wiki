@@ -29,9 +29,10 @@ sudo apt-get install libpcap-dev
 Super Key >> network connection >> Velodyneとの接続を選択して編集 >> Naming >> 
 IPv4 Settings >> Manual >> Set network below
 
-* Address 192.168.3.xxx
-* Netmask 255.255.255.0
-* Gateway 192.168.3.1
+* Address:192.168.3.xxx
+* Netmask:255.255.255.0
+* Gateway:192.168.3.1
+
 
 * SmartPal5のVelodyneはEthernetポートに繋げているためeth0である、この項ではeth0で表記する
 * USB3.0-EthernetアダプタでUSB接続している場合は基本eth1になる
