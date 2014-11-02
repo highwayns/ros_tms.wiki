@@ -20,11 +20,11 @@ sudo apt-get install libpcap-dev
 1) 付属のアダプタでLIDARの電源を入れる
 
 2) PCにEthernetポートを追加する
-* USB3.0-Ethernetアダプタを使用して接続すると不具合が起きる事がある(後述)
+* ~~USB3.0-Ethernetアダプタを使用して接続すると不具合が起きる事がある(後述)~~
 
 3) LIDARをPCのEthernetポートにつなげる 
 
-4) IPを192.168.3.xの範囲でそのポートに割り当てる
+4) IPを192.168.3.xの範囲でそのポートに割り当てる(※暫定版)
 
 Super Key >> network connection >> Velodyneとの接続を選択して編集 >> Naming >> 
 IPv4 Settings >> Manual >> Set network below
@@ -37,15 +37,8 @@ IPv4 Settings >> Manual >> Set network below
 * USB3.0-EthernetアダプタでUSB接続している場合は基本eth1になる
 * 他のデバイスを繫いでいた場合はeth2以上にもなるためifconfigで確認すると良い
 
-5) LIDARのIPアドレスを割り当てる
 
-```sh
-sudo route add 192.168.1.201 eth0
-```
-
-* 192.168.1.201はVelodyneのデフォルトIPである
-
-6) Calibration
+5) Calibration
 
 * 32db.xmlはVelodyne付属のキャリブレーション用ファイルである
 * 32db.xmlから32db.yamlを生成する
@@ -59,9 +52,9 @@ rosrun velodyne_pointcloud gen_calibration.py 32db.xml
 
 * IP、ルーティングの設定をする
 ```sh
-sudo ifconfig eth0 192.168.3.100
 sudo route add 192.168.1.201 eth0
 ```
+* 192.168.1.201はVelodyneのデフォルトIPである
 
 * 32db.yamlのパスを指定し、pointcloudを生成するlaunchファイルを起動させる
 ```sh
@@ -78,7 +71,7 @@ rosrun rviz rviz -f velodyne
 * "Point Cloud2"'s "Topic" field = "/velodyne_points"
 * 点群データが表示されれば成功
 
-* USB3.0-Ethernetアダプタを使用している場合、途中でルーティング設定が消え、データが送られて来なくなる事がある。その場合sudo route add 192.168.1.201 eth0をやりなおす
-* それでも復帰しなければsudo ifconfig eth0 192.168.3.100もやり直す
+* ~~USB3.0-Ethernetアダプタを使用している場合、途中でルーティング設定が消え、データが送られて来なくなる事がある。その場合sudo route add 192.168.1.201 eth0をやりなおす~~
+* ~~それでも復帰しなければsudo ifconfig eth0 192.168.3.100もやり直す~~
 
 [[images/velodyneofsmartpal.png]]
