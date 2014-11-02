@@ -25,6 +25,7 @@ sudo apt-get install libpcap-dev
 3) LIDARをPCのEthernetポートにつなげる 
 
 4) IPを192.168.3.xの範囲でそのポートに割り当てる
+
 Super Key >> network connection >> Velodyneとの接続を選択して編集 >> Naming >> 
 IPv4 Settings >> Manual >> Set network below
 
