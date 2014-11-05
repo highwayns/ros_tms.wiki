@@ -1,5 +1,6 @@
 # ROS-TMS
 * version : v3.3.4
+* license : BSD License
 * git tag v3.1.4 808633ca2 / v3.0.0 e3b481e9c
 * date : 2014.10.12 (since 2012.5.1 ROS-TMS / since 2005.11.1 TMS)
 * director :
