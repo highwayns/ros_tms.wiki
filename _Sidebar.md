@@ -59,4 +59,4 @@ ETC.
 * [How to use velodyne](how-to-use-velodyne)
 * [How to use vicon tracker](vicon-tracker)
 * [How to use kobuki package](kobuki_pkg)
-* [How to set the smartpal control pc](smartpal_control_pc)
+* [How to set the smartpal's pc](smartpal_control_pc)
