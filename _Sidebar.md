@@ -11,6 +11,10 @@ Database
 * [tms_db](tms_db)
 * [tms_db_manager](tms_db_manager)
 
+Task Scheduler
+* [tms_ts_smach](tms_ts_smach)
+* [tms_ts_ts](tms_ts_ts) 
+
 Robot Controller
 * [tms_rc_katana](tms_rc_katana)
 * [tms_rc_pioneer](tms_rc_pioneer)
@@ -39,10 +43,6 @@ Sensor System
 State Analyzer
 * [tms_sa_bas](tms_sa_bas)
 * [tms_sa_missing_objects](tms_sa_missing_objects)
-
-Task Scheduler
-* [tms_ts_smach](tms_ts_smach)
-* [tms_ts_ts](tms_ts_ts) 
 
 User Request
 * [tms_ur_client](tms_ur_client)
