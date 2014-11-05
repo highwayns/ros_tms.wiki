@@ -1,8 +1,8 @@
 ROS-TMS
 * [Introduction of ROS-TMS](home)
-*[Installation](install)
-*[Installation(server)](ros_tms-server)
-*[Run ROS-TMS](run-ros_tms)
+* [Installation](install)
+* [Installation(server)](ros_tms-server)
+* [Run ROS-TMS](run-ros_tms)
 
 Messages of ROS-TMS
 *[TMS_MSG](tms_msg)
