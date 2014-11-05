@@ -1,5 +1,5 @@
 ROS-TMS
-*[Introduction of ROS-TMS](home)
+* [Introduction of ROS-TMS](home)
 *[Installation](install)
 *[Installation(server)](ros_tms-server)
 *[Run ROS-TMS](run-ros_tms)
