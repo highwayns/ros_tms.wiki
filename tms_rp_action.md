@@ -50,20 +50,21 @@ rosservice call /rp_move "robot_id: 2002 x: 7000.0 y: 4000.0 theta: -90.0"
 rosservice call /rp_move "robot_id: 2002 x: 7000.0 y: 4000.0 theta: -90.0"
 ```
 
-### サブタスクの説明
+### About Subtask
 
-* Simulationの場合はchoreonoidバーのsimulationボタン，
-ReamTimeの場合はstandbyボタンを押す.
+* in Simulation case: push "S" button, 
+in ReamTime case: push "ROS"button
 
-1. move : 目的地までの移動
-2. grasp : 対象物の把持
-3. give : 物品手渡し
+1. move : move from present location to destination
+2. grasp : grab at an object
+3. give : give handling object to person
 
 ```sh
-1. rosservice call /rp_cmd "command: 9001 robot_id: 2002 arg: - 6011"
-// argで渡した家具IDへロボットが移動する際の移動候補点まで移動
- 1'. rosservice call /rp_cmd "command: 9001 robot_id: 2002 arg: - -1, 7000, 4000, -90.0"
- // arg[0]=-1のとき，目標座標を与えて移動させることができる
-2. rosservice call /rp_cmd "command: 9002 robot_id: 2002 arg: - 7001"
-3. rosservice call /rp_cmd "command: 9003 robot_id: 2002 arg: - 1001"
+// move in front of the furniture
+1. rosservice call /rp_cmd "command: 9001 robot_id: 2002 arg: [6011]"
+ // arg[0]=-1: directly teach destination
+ 1'. rosservice call /rp_cmd "command: 9001 robot_id: 2002 arg: [-1, 7000, 4000, -90.0]"
+
+2. rosservice call /rp_cmd "command: 9002 robot_id: 2002 arg: [7001]"
+3. rosservice call /rp_cmd "command: 9003 robot_id: 2002 arg: [1001]"
 ```
