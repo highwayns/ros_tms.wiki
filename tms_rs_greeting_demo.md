@@ -1,83 +1,88 @@
-# smartpalV 挨拶デモ作成マニュアル
-オープンキャンパス用に作成した，smartpalVの発話と関節遷移を行うパッケージです.
+# smartpalV greeting demo for Open campus
 
-## 1. 起動
-* コマンド
+@pkg: smartpalV's easy action and speech
+
+## 0. The most simple service
+```
+// You can choose number to perform some specific demonstration
+rosrun tms_rs_greeting_demo greeting_demo
+```
+
+
+## 1. Run
+* Command
 
 ```
-// smartpal側
-rosrun tms_rc_smartpal_control smartpal5_control //関節遷移ノード
-rosrun tms_rc_smartpal_tts smartpal_tts // 発話用ノード
+// smartpal_PC
+rosrun tms_rc_smartpal_control smartpal5_control // for action
+rosrun tms_rc_smartpal_tts smartpal_tts // for speech
 
-// 同じネットワーク内のPC
-// ノードの起動と同時にパラメータを登録
+// PC
+// run node and register param\
 roslaunch tms_rs_greeting_demo greeting_demo.launch
 ```
 
-サービス呼び出し
+Call service
 ```
 rosservice call /opencampus_greeting "id: 0 task: '[demo_name]'"
 ```
 
 
-* サービス仕様
+* srvice
 
-サービス名: opencampus_greeting
+srv_name: opencampus_greeting
 
-srvファイル: tms_msg_rs::rs_task
+.srv_file: tms_msg_rs::rs_task
 
 ```
-int32 id // 不使用
-string task // 作成したデモ名
+int32 id // non-use
+string task // demo_name
 ---
 int8 result
 tms_msg_rs/robot_task data
 ```
 
 
-## 2. 新しいデモの追加方法
-* tms_rs/tms_rs_greeting_demo/open_campus.yamlファイルにパラメータとして動きや音声を追加する.
-* [Parameter Server](http://wiki.ros.org/Parameter%20Server)参照.
+## 2. How to add new demo motion
+* tms_rs/tms_rs_greeting_demo/open_campus.yaml : register params
+* Please check parameter server[Parameter Server](http://wiki.ros.org/Parameter%20Server).
 
-### :snail:  3つの構成要素(main block，sub block，value)について
+### :snail:  About "main block"，"sub block"，"value"
 
 
 #### 1. main block
-* モーション
+* motion
 
-2で定義するサブブロックのモーション名の集合をデモ動作とし，命名する.
+demo motion :nset of sub block motion.
+You can name main block's name systematically.
 
-命名規則
+Naming rules
 
 ```
 [demo_name] + M
 ```
 
-* 発話
+* speech
 
-3で定義する発話の集合として，以下の形式で命名.
 ```
 [demo_name] + S
 ```
 
-同時に，発話のタイミングを，以下の規則で定義(double型配列)，命名.
+timing of speech(array double)
 ```
 [demo_name] + S + _t
 ```
 
 
-:ninja: main blockのモーション・発話・発話タイミングは全て1:1対応！
+:ninja: main block: motion: speech: timing of speech = 1:1:1:1！
 
 #### 2. sub block
-* モーション
-3で定義する関節角を任意個繋げて遷移をつくり，命名する.
-
-* 発話は該当なし
+* motion
 
 #### 3. motion value/speech value
-* モーション・・・motion_value_name: [double 角関節角]
+* motion・・・motion_value_name: [double _joint_angle_]
 
-:grinning: ここではsmartpalVのその場での挨拶デモを対象としているので，配列の関節り当ては以下の通り
+:grinning: allocation array
 
 | [0] |   [1]  |   [2]  |  [3]  |  [4]  |  [5]  |  [6]  |  [7]  |  [8]  |  [9]  |
 | --- | ------ | ------ | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -87,29 +92,27 @@ tms_msg_rs/robot_task data
 | -------- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | -------- |
 | Rgripper | Larm1 | Larm2 | Larm3 | Larm4 | Larm5 | Larm6 | Larm7 | Lgripper |
 
-* 発話・・・speech_value_name: 'string 発話したい英文'
+* speech・・・speech_value_name: '_string text_(English only)'
 
 
 
 
-###### 補足
+###### codicil
 
-動きをシミュレーション(choreonoid)で確認したいとき
+How to check motion with choreonoid
 
-###### :person_bowing_deeply: シミュレーションと実機では，左腕のパラメータの正負が異なる関節があるので要注意!!
+###### :person_bowing_deeply: Be careful joint angle's positive and negative!!
 (Larm_joint2,3,5,7)
 
-tms_rs_greeting.cpp内の関節遷移サービスをvirtual_controlに変更し，
+change the line as below.
 
 ```
   //motion_client = n.serviceClient<tms_msg_rc::smartpal_control>("sp5_control");
   motion_client = n.serviceClient<tms_msg_rc::smartpal_control>("sp5_virtual_control");
 ```
 
-関連ノードを立ち上げた上で，上記の通りサービス要求を行う.
-
 ```
-// シミュレーション環境立ち上げ
+// run necessary nodes for simulation
 roslaunch tms_db_manager tms_db_manager.launch
 cd choreonoid && bin/choreonoid
 rosrun tms_rc_smartpal_virtual_control smartpal_virtual_control
