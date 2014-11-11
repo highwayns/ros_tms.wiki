@@ -160,13 +160,11 @@ sudo apt-get install git
 ### Configuration
 
 ```sh
-git config --global user.name "Manager"
-git config --global user.email MANAGER_EMAIL@irvs.ait.kyushu-u.ac.jp
-git config --global push.default simple
 git config --global --add color.ui true
 git config --global --list
 ```
 
+<!--
 ### Generating SSH keys
 [Generating SSH keys - GitHub Help](https://help.github.com/articles/generating-ssh-keys/)  
 Add the generated SSH key to the manager's GitHub account
@@ -175,6 +173,7 @@ ssh-keygen -t rsa -C "MANAGER_EMAIL@irvs.ait.kyushu-u.ac.jp"
 cat ~/.ssh/id_rsa.pub
 ssh-add ~/.ssh/id_rsa
 ```
+-->
 
 ### Cloning
 
@@ -205,7 +204,9 @@ mv ~/choreonoid-1.4.0 ~/choreonoid
 ### Extracting graspPlugin files
 
 ```sh
-tar -xvzf graspPlugin.tar.gz -C ~/choreonoid/extplugin
+cd ~/
+wget http://choreonoid.org/GraspPlugin/i/sites/default/files/graspPlugin-1.4-ros-tms.zip
+unzip graspPlugin-1.4-ros-tms.zip -d ~/choreonoid/extplugin
 ```
 ### Make Choreonoid and graspPlugin
 
@@ -294,8 +295,8 @@ Comment some lines out
 ```sh
 sudo nano /etc/mysql/my.cnf 
 ```
-* []()**#**skip-external-locking
-* []()**#**bind-address = 127.0.0.1
+* #skip-external-locking
+* #bind-address = 127.0.0.1
 
 **Setting**
 
