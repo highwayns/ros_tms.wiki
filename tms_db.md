@@ -44,6 +44,7 @@ CREATE TABLE `data` (
   `state` int(11) DEFAULT NULL,
   `task` varchar(500) DEFAULT NULL,
   `note` varchar(500) DEFAULT NULL,
+  `tag` varchar(500) DEFAULT NULL,
   PRIMARY KEY (`time`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
@@ -51,7 +52,7 @@ CREATE TABLE `data` (
 # Update the content of ID Table
 
 ```mysql
-UPDATE `rostmsdb`.`id` SET `time`='0', `x`='0', `y`='0', `z`='0', `rr`='0', `rp`='0', `ry`='0', `offset_x`='0', `offset_y`='0', `offset_z`='0', `joint`='', `weight`='0', `rfid`='', `etcdata`='', `place`='0', `extfile`='', `sensor`='0', `probability`='0.0', `state`='0', `task`='', `note`='' WHERE `id`='1000';
+UPDATE `rostmsdb`.`id` SET `time`='0', `x`='0', `y`='0', `z`='0', `rr`='0', `rp`='0', `ry`='0', `offset_x`='0', `offset_y`='0', `offset_z`='0', `joint`='', `weight`='0', `rfid`='', `etcdata`='', `place`='0', `extfile`='', `sensor`='0', `probability`='0.0', `state`='0', `task`='', `note`='', `tag`='' WHERE `id`='1000';
 SELECT * FROM rostmsdb.id;
 ```
 
@@ -98,6 +99,7 @@ float64   probability
 int32     state
 string    task
 string    note
+string    tag
 ```
 
 # TmsdbGetData.srv
@@ -136,6 +138,7 @@ tms_msg_db/Tmsdb[]  tmsdb
 |state        | State​ | int32 |
 |task         | Task​ | string |
 |note         | note​ | string |
+|tag          | tag​ | string |
 
 * joint (smartpal5)
 : lumba_low, lumba_high, jR[0]...[6], gripper_right, jL[0]...[6], gripper_left
