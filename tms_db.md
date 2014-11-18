@@ -2,21 +2,21 @@
 
 | table name | type | explanation |
 | --- | --- | --- |
-| id             | none | 基本情報| 
-| history_data   | none | 履歴データ |
-| backup_data    | none | 長期保存データ | 
-| data_person    | 体 1000 : person | データ(人)  | 
-| data_robot     | 体 2000 : robot | データ(ロボット) |
-| data_sensor    | 体 3000 : sensor | データ(センサ) | 
-| data_structure | 場 4000 : structure | データ(建物) |
-| data_space     | 場 5000 : space | データ(空間) |
-| data_furniture | 物 6000 : furniture | データ(家具) |
-| data_object    | 物 7000 : object | データ(物体) |
-| data_task      | 事 8000 : task | データ(事) |
-| data_subtask   | 事 9000 : subtask | データ(サブ事) |
-| data_state     | 事 10000 : state | データ(環境変化) |
+| id             | none | Basic information | 
+| history_data   | none | History data |
+| backup_data    | none | Long-term storage data | 
+| data_person    | 体 1000 : person | Data (person)  | 
+| data_robot     | 体 2000 : robot | Data (robot) |
+| data_sensor    | 体 3000 : sensor | Data (sensor) | 
+| data_structure | 場 4000 : structure | Data (structure) |
+| data_space     | 場 5000 : space | Data (space) |
+| data_furniture | 物 6000 : furniture | Data (furniture) |
+| data_object    | 物 7000 : object | Data (object) |
+| data_task      | 事 8000 : task | Data (task) |
+| data_subtask   | 事 9000 : subtask | Data (subtask) |
+| data_state     | 事 10000 : state | Data (state of environment) |
 
-# ROS-TMS Database Table 作成方法
+# How to make the ROS-TMS database table
 
 ```mysql
 CREATE TABLE `data` (
@@ -55,7 +55,7 @@ UPDATE `rostmsdb`.`id` SET `time`='0', `x`='0', `y`='0', `z`='0', `rr`='0', `rp`
 SELECT * FROM rostmsdb.id;
 ```
 
-# Table毎のPrimaryKey設定
+# PrimaryKey setting of each table
 
 ```mysql
 id,   PRIMARY KEY (`id`)
@@ -108,40 +108,41 @@ tms_msg_db/Tmsdb  tmsdb
 tms_msg_db/Tmsdb[]  tmsdb
 ```
 
-# tmsdbの各項目の内容
+# The contents of each item of tmsdb
+
 | column name | content | datatype |
 | --- | --- | --- |
-|time         | ms単位の時間​ | string |
-|type         | 対象タイプ​ | string |
-|id           | 対象ID​ | int32 |
-|name         | 対象名​ | string |
-|x            | 座標ｘ​ | float64 |
-|y            | 座標ｙ​ | float64 |
-|z            | 座標ｚ​ | float64 |
-|rr           | Roll (x軸角度)​ | float64 |
-|rp           | Pitch (y軸角度)​ | float64 |
-|ry           | Yaw (z軸角度)​ | float64 |
-|offset_x     | 中心点からのオフセット​x | float64 |
-|offset_y     | 中心点からのオフセット​y | float64 |
-|offset_z     | 中心点からのオフセット​z | float64 |
-|joint        | 各関節の角度​ | string |
-|weight       | 重さ​ | float64 |
-|rfid         | RFタグの番号 | string |
-|etcdata      | その他の値、温度など​ | string |
-|place        | 上位の場所​ | int32 |
-|extfile      | 外部ファイル、pcd・imgsなどのFTP Addr. | string |
-|sensor       | センサID​ | int32 |
-|probability  | 確率（0.0～1.0） | float64 |
-|state        | 状態​ | int32 |
-|task         | タスク​ | string |
-|note         | 備考​ | string |
+|time         | Time (ms unit)​ | string |
+|type         | Target type​ | string |
+|id           | Target ID​ | int32 |
+|name         | Target name​ | string |
+|x            | Target position of ｘ​ | float64 |
+|y            | Target position of ｙ​ | float64 |
+|z            | Target position of ｚ​ | float64 |
+|rr           | Roll (x axis)​ | float64 |
+|rp           | Pitch (y axis)​ | float64 |
+|ry           | Yaw (z axis)​ | float64 |
+|offset_x     | Offset X from the center point | float64 |
+|offset_y     | Offset y from the center point | float64 |
+|offset_z     | Offset z from the center point | float64 |
+|joint        | Angle of each joint​ | string |
+|weight       | Weight​ | float64 |
+|rfid         | Number of RF tag | string |
+|etcdata      | Other values, temperature, etc.​ | string |
+|place        | Location | int32 |
+|extfile      | External file, FTP Addr such as pcd and image file | string |
+|sensor       | Sensor ID​ | int32 |
+|probability  | Probability （0.0～1.0） | float64 |
+|state        | State​ | int32 |
+|task         | Task​ | string |
+|note         | note​ | string |
 
 * joint (smartpal5)
 : lumba_low, lumba_high, jR[0]...[6], gripper_right, jL[0]...[6], gripper_left
 
-# ROS-TMSの基本単位
+# Basic unit of ROS-TMS
 
-| 単位 | ROS | ROS-TMS |
+| Unit | ROS | ROS-TMS |
 | --- | --- | --- | 
 | length | meter | mm |
 | mass | kilogram | gram |
@@ -157,7 +158,7 @@ tms_msg_db/Tmsdb[]  tmsdb
 
 * ref. http://www.ros.org/reps/rep-0103.html
 
-# ROS-TMSの座標
+# Coordinates of ROS-TMS
 
 | coordinate | explanation | color |
 | --- | --- | --- | 
@@ -165,9 +166,9 @@ tms_msg_db/Tmsdb[]  tmsdb
 | y | Left | G |
 | z | Up | B |
 
-# ROS-TMSの基本中心
+# Center position of model in ROS-TMS
 
-* モデルの中心座標 : 真ん中
+* Center coordinates of the model: Middle of model
 
 # Setting of ROSTMS Database
 
