@@ -5,16 +5,16 @@
 | id             | none | Basic information | 
 | history_data   | none | History data |
 | backup_data    | none | Long-term storage data | 
-| data_person    | 体 1000 : person | Data (person)  | 
-| data_robot     | 体 2000 : robot | Data (robot) |
-| data_sensor    | 体 3000 : sensor | Data (sensor) | 
-| data_structure | 場 4000 : structure | Data (structure) |
-| data_space     | 場 5000 : space | Data (space) |
-| data_furniture | 物 6000 : furniture | Data (furniture) |
-| data_object    | 物 7000 : object | Data (object) |
-| data_task      | 事 8000 : task | Data (task) |
-| data_subtask   | 事 9000 : subtask | Data (subtask) |
-| data_state     | 事 10000 : state | Data (state of environment) |
+| data_person    | Object 1000 : person | Data (person)  | 
+| data_robot     | Object 2000 : robot | Data (robot) |
+| data_sensor    | Object 3000 : sensor | Data (sensor) | 
+| data_structure | Location 4000 : structure | Data (structure) |
+| data_space     | Location 5000 : space | Data (space) |
+| data_furniture | Location 6000 : furniture | Data (furniture) |
+| data_object    | Location 7000 : object | Data (object) |
+| data_task      | Task 8000 : task | Data (task) |
+| data_subtask   | Task 9000 : subtask | Data (subtask) |
+| data_state     | Task 10000 : state | Data (state of environment) |
 
 # How to make the ROS-TMS database table
 
