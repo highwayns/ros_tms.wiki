@@ -4,15 +4,6 @@
 2.　rps_planner      :　動作計画
 3.　rps_commander    :　実行命令
 
-## 手順
-
-```
-rosrun tms_rp_rps_checker rps_map_publisher
-rosrun tms_rp_rps_planner rps_voronoi_path_planner
-rosrun tms_rp_rps_planner rps_path_planner 
-rosrun tms_dev_viewer tms_viewer
-```
-
 voronoi_path
 [[images/20140717093104.png]]
 
