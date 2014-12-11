@@ -38,7 +38,8 @@ Sensor System
 * [tms_ss_his](tms_ss_his)
 * [tms_ss_ics](tms_ss_ics)
 * [tms_ss_ods](tms_ss_ods)
-* [tms_ss_vicon](tms_ss_vicon) 
+* [tms_ss_vicon](tms_ss_vicon)
+* [tms_ss_vs](tms_ss_vs) 
 
 State Analyzer
 * [tms_sa_bas](tms_sa_bas)
