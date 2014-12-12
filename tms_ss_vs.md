@@ -11,7 +11,7 @@ rosrun tms_ss_vs heartrate.py
 rosrun tms_ss_vs heartrate.py
 ```
 
-# Run mindwave sensor node(old)
+## Run mindwave sensor node(old)
 1. connect MindWaveMoblie in GUI
 2. bind bluetooth device as SPP(virtual serial port)
 ```sh
