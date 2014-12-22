@@ -1,9 +1,10 @@
 # Tms Ts Ts
 
 # 0. OverView
+
 @pkg: break requested task down into its constituent parts(_SUBTASKs_)
 
-    : generate python script for task executing. Subtask will be operated in sequential or parallel through task executing machine dmach.(SMACH:[smach](http://wiki.ros.org/smach))
+    : generate python script for task executing. Subtask will be operated in sequential or parallel through task executing machine "smach".(SMACH:[smach](http://wiki.ros.org/smach))
 
 
 * Activate necessary nodes to run TS
