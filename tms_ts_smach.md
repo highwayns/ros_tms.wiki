@@ -23,5 +23,10 @@ rosrun smach_viewer smach_viewer.py
 ```
 
 # 3.Example
+Here are examples
+.
+Image1: Sequential Task
 ![smach_viewer's image1: Sequential Task](images/sq_task_viewer.png)
+
+Image2: Concurrence Task
 ![smach_viewer's image2: Concurrence Task](images/cc_task_viewer.png)
