@@ -21,3 +21,7 @@ chmod +x scripts/[scripts's_name].py
 ```
 rosrun smach_viewer smach_viewer.py
 ```
+
+# 3.Example
+![smach_viewer's image1: Sequential Task](images/sq_task_viewer.png)
+![smach_viewer's image2: Concurrence Task](images/cc_task_viewer.png)
