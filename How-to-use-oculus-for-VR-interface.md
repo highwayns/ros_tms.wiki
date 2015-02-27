@@ -14,7 +14,6 @@
 
 ``
   cd ~/choreonoid
-
   bin/choreonoid
 ``
 
