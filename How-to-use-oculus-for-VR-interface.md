@@ -20,9 +20,13 @@
 5. press 3 buttons to visualize alteration in the environment
 
 5-1. OculusDK2
+
 5-2. option of visibility
+
 ![](images/ros_button.png)
+
 5-3. connect to the ros
+
 ![](images/visualize_button.png)
 
-* 起動したchoreonoidの画面をoculusに前画面表示で映す．
+* 起動したchoreonoidの画面をoculusに全画面表示で映す．
