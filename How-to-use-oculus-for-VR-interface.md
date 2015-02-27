@@ -1,6 +1,7 @@
 # Start Oculus
 
 0. check the connection between PC and oculus
+
    :checkered_flag: Make sure that vicon system is running and publishing oculus's position
 
 1. boot the PC (press F1)
