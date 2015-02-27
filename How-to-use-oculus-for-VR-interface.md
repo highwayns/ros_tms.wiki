@@ -11,8 +11,10 @@
 3. double-click on "oculusdへのリンク" at the left corner of the desktop
 
 4. open a new terminal and launch choreonoid
+
 ``
   cd ~/choreonoid
+
   bin/choreonoid
 ``
 
