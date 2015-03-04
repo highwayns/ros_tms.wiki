@@ -49,6 +49,20 @@ CREATE TABLE `data` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
 
+### 移動候補点の定義：【id table】
+:+1: robot/furnitureのetc_dataに,以下の形で定義
+(複数のロボットに対して定義するときは,「;」で繋ぐ)
+
+`robot_name;x(mm),y(mm),yaw(deg)`
+
+### タスクの定義：【id table(8001~8999)】
+例(get_object): 9001$oid 9002$oid + 9003$uid +
+
+User Requestから来る最大の引数データ
+
+`oid:object_id, uid:user_id, rid:robot_id, pid:place_id`
+
+
 # Update the content of ID Table
 
 ```mysql
