@@ -6,6 +6,8 @@
 
 generate python script for task executing. Subtask will be operated in sequential or parallel through task executing machine "smach".(SMACH:[smach](http://wiki.ros.org/smach))
 
+* ts_master: URを受け取ってリストに格納,サブタスクの終了やエラー通知を制御(state_control)
+* ts_nodelet: サブタスク分解,URからの引数をもらってSMACHスクリプト生成,実行
 
 * Activate necessary nodes to run TS
 
