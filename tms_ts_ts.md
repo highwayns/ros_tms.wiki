@@ -6,9 +6,6 @@
 
 generate python script for task executing. Subtask will be operated in sequential or parallel through task executing machine "smach".(SMACH:[smach](http://wiki.ros.org/smach))
 
-* ts_master: URを受け取ってリストに格納,サブタスクの終了やエラー通知を制御(state_control)
-* ts_nodelet: サブタスク分解,URからの引数をもらってSMACHスクリプト生成,実行
-
 * Activate necessary nodes to run TS
 
 ```
@@ -18,9 +15,9 @@ roslaunch tms_db_manager tms_db_manager.launch
 // tms_rc -> robots' driver
 ```
 
-:speech_balloon:tms_ts_master : node for activating nodelet_manager and managing ts_nodelet
+:speech_balloon:tms_ts_master : URを受け取ってリストに格納,サブタスクの終了やエラー通知を制御(state_control)
 
-:speech_balloon:tms_ts_nodelet : library for executing one task.
+:speech_balloon:tms_ts_nodelet : サブタスク分解,URからの引数をもらってSMACHスクリプト生成,実行
 
 # 1. How to run
 
