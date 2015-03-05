@@ -24,7 +24,7 @@ rosrun smach_viewer smach_viewer.py
 
 :star: smach_viewer's bug??
 
-change /opt/ros/indigo/lib/python2.7/dist-packages/xdot/xdot.py as below
+rewrite 480th row of the /opt/ros/indigo/lib/python2.7/dist-packages/xdot/xdot.py as below
 
 `return int(self.read_code()) -> return int(float(self.read_code()))`
 
