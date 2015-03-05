@@ -20,6 +20,10 @@ roslaunch tms_db_manager tms_db_manager.launch
 rosrun tms_ss_vicon vicon_stream(+ vicon tracker)
 cd ~/choreonoid && bin/choreonoid(+ push necessary buttons)
 robots' driver
+// move,grasp,giveでは,
+// SmartPalVのRCでは,各命令のreturnのタイミングを
+// ロボットの状態がReadyになるまで待機していることが前提
+// smartpal5_2はローカルで変更された関数があるので注意．
 ```
 
 :star: (move,graspで引数にoidを使うとき)物品を手動で配置
