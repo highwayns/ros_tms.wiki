@@ -87,6 +87,17 @@ DB 【data_table】のplace情報に格納された家具のDB【id_table】etc_
 * SmartPalVの場合,choreonoid上で右の第2関節を-10にする
 (choreonoid起動時には第2関節が0で,腕と胴体が接触しているため)
 
+* KXPでgraspを行うとき(graspでchoreonoidがおちる場合)
+
+~/catkin_ws/src/ros_tms/tms_rp/tms_models/robot/KXP/Plugin以下の
+ソースファイルとヘッダファイル,CMakeLists.txtを
+~/choreonoid/extplugin/graspPlugin/RobotModels/KXP/Plugin以下にコピーしてコンパイルし,
+生成された「.so」「.so.0」「.so.0.0.0」ファイルを
+~/catkin_ws/src/ros_tms/tms_rp/tms_models/robot/KXP/Plugin以下に置き換えて
+実行してみてください．
+
+コンパイルするときは,choreonoidで
+`ccmake .`をし,GRASP_ROBOT_MODEL_PLUGINSに「KXP/Plugin」が追加されていることを確認してください．
 
 ##### give(command:9003) : give handling object to person
 
@@ -137,7 +148,7 @@ bool tms_rp::TmsRpSubtask::name_of_subtask(void) {
         // tsがサブタスクを実行しているスレッド数を管理する必要があるので,state_controlサービスを
 	tms_msg_ts::ts_state_control s_srv;
 	s_srv.request.type = 1; // for subtask state update;
-	s_srv.request.state = 0;
+	s_srv.request.state = 0; // 失敗
 
         // 実際の処理
 
@@ -147,7 +158,7 @@ bool tms_rp::TmsRpSubtask::name_of_subtask(void) {
 	return false;
 
 	// 正常終了時
-	s_srv.request.state = 1;
+	s_srv.request.state = 1; // 成功
 	state_client.call(s_srv);
 	return true;
 }
