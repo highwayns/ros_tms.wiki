@@ -6,25 +6,43 @@
 
 generate python script for task executing. Subtask will be operated in sequential or parallel through task executing machine "smach".(SMACH:[smach](http://wiki.ros.org/smach))
 
-* Activate necessary nodes to run TS
-
-```
-// tms_db -> DB
-roslaunch tms_db_manager tms_db_manager.launch
-// tms_rp -> choreonoid
-// tms_rc -> robots' driver
-```
-
 :speech_balloon:tms_ts_master : URを受け取ってリストに格納,サブタスクの終了やエラー通知を制御(state_control)
 
 :speech_balloon:tms_ts_nodelet : サブタスク分解,URからの引数をもらってSMACHスクリプト生成,実行
 
+
 # 1. How to run
 
+* 先に起動しておくもの
+```
+roscore
+roslaunch tms_db_manager tms_db_manager.launch
+rosrun tms_ss_vicon vicon_stream(+ vicon tracker)
+cd ~/choreonoid && bin/choreonoid(+ push necessary buttons)
+robots' driver
+```
+
+:star: (move,graspで引数にoidを使うとき)物品を手動で配置
+
+1. SmartPalV,棚6011のとき:チップスター(x,y,z,place,sensor,state)=(615,30,830,6011,3001 or 3005,1)
+
+2. SmartPalV,棚6010のとき:チップスター(x,y,z,place,sensor,state)=(230,0,600,6010,3001 or 3005,1)
+
+* TSとSmach Viewerの起動
 ```
 // run ts_master
 rosrun tms_ts_ts ts_master
+// run smach_viewer
+rosrun smach_viewer smach_viewer.py
 ```
+##### install smach_viewer
+`sudo apt-get install ros-indigo-smach-viewer`
+
+:star: fix a bug
+
+rewrite the 480th row of the /opt/ros/indigo/lib/python2.7/dist-packages/xdot/xdot.py
+
+`return int(self.read_code()) -> return int(float(self.read_code()))`
 
 * Call service
 tms_msg_ts/ts_req.srv
