@@ -1,15 +1,13 @@
-# Rosjava Apps
-
-## Development Environment
+## Development environment
 Two ways to develop Android apps with rosjava.
 
-1. ROS development with rosjava installation  
-You can build the multiple packages in one shot; running catkin_make, at the catkin workspace. Under the hood, each android stack calls out to gradle. Refer to this [link](http://wiki.ros.org/android/Tutorials/hydro/Installation%20-%20Ros%20Development%20Environment).
-2. **Android Studio development without rosjava installation :sparkles:  
-The populated build script connects your project to github repository, requiring no rosjava core library. Refer to this [link](http://wiki.ros.org/android/Tutorials/hydro/Installation%20-%20Android%20Studio%20Development%20Environment).**
+#### 1. Catkin development environment with rosjava installation  
+You can build the multiple rosjava packages in one shot; running catkin_make, at the catkin workspace.  
+Refer to this [link](http://wiki.ros.org/rosjava/Tutorials/indigo/Installation).
 
-> **Note**: The following way supports only the official msgs such as std_msgs. To use unofficial msgs, need to add any artifacts (.jar) for rosmsgs into libs or need to [generate java files from packages in catkin workspace.](http://wiki.ros.org/rosjava/Tutorials/hydro/Unofficial%20Messages)
-
+#### 2. Any environment with no rosjava installation  
+Build scripts pull in maven to your project, requiring no rosjava core library. Supports development on Windows.  
+Refer to this [link](http://wiki.ros.org/rosjava/Tutorials/indigo/No%20Ros%20Installation).
 
 ## Android Studio
 
@@ -18,23 +16,44 @@ Download and install [Android Studio](https://developer.android.com/sdk/installi
 
 ### Prepare the Android SDK
 Prepare any of the following APIs.  
-> [Android SDK Versions](http://wiki.ros.org/sig/Rosjava/Android%20SDK%20Versions)  
+> [Android SDK Versions](http://wiki.ros.org/android/FAQ/Android%20SDK%20Versions)
 
 > * API 10 (Gingerbread)  
-* API 13 (Honeycomb)  
-* API 17 (Jellybean)  
+* API 13 (Honeycomb)
+* API 15 (Ice Cream)  
+* API 18 (Jellybean)
 
-### Create a new project
+## Create new projects
 
-## Edit the subproject's build.gradle
-Utilize **remote** dependencies as a core library.
+### catkin
+```sh
+$ mkdir -p ~/YOUR_WORKSPACE/src
+$ cd src
+# catkin_create_android_pkg [package name] [dependecy 1] [dependecy 2] ..
+$ catkin_create_android_pkg test_pkg android_core rosjava_core std_msgs
+$ cd test_pkg
+# catkin_create_android_project [-t TARGET_VERSION] [-p ANDROID_PACKAGE_NAME] [-a AUTHOR] [NAME]
+$ catkin_create_android_project -t 13 -p com.github.irvs.ros_tms.test_project test_project
+$ cd ../..
+$ catkin_make
+```
+Then the package has CMakeLists.txt
+```CMake
+# CMakeLists.txt
+cmake_minimum_required(VERSION 2.8.3)
+project(android_extras)
+find_package(catkin REQUIRED rosjava_build_tools)
+catkin_android_setup(assembleRelease uploadArchives)
+catkin_package()
+```
 
-> **Note**: Probably the followings does not support the latest gradle.
+### no rosjava
+Create a new project on Android Studio.
 
-> * **Gradle build tools: 0.12.+**  
-Refer to the project's build.gradle  
-* **Wrapper: 1.10**  
-Refer to distributionUrl of gradle-wrapper.properties
+## Rosjava dependencies
+
+### 1. Edit the subproject's build.gradle
+Utilize **remote** dependencies.
 
 Add repositories.
 
@@ -56,12 +75,14 @@ dependencies {
         exclude group: 'junit'
         exclude group: 'xml-apis'
     }
+    // e.g. official msgs
     compile 'org.ros.rosjava_messages:std_msgs:[0.1,)'
     compile 'org.ros.rosjava_messages:sensor_msgs:[0.1,)'
+    compile 'org.ros.rosjava_messages:geometry_msgs:[0.1,)'
 }
 ```
 
-Add packagingOptions
+Add packagingOptions (license)
 
 ```groovy
 packagingOptions {
@@ -71,7 +92,7 @@ packagingOptions {
 
 ```
 
-## Edit AndroidManifest.xml
+### 2. Edit AndroidManifest.xml
 Add the permission below.
 
 ```xml
@@ -92,16 +113,18 @@ Add MasterChooser and NodeMainExecutor
 </service>
 ```
 
-## Sync the project
+### 3. Sync the project
 Sync your project with gradle files.
 
-## MainActivity class
+## Minimal codes
+
+### MainActivity class
 ```java
 package ...;
 
 import ...
 
-// Do not extend Activity, but RosActivity
+// Do not extend Activity, but RosActivity!
 public class MainActivity extends RosActivity{
 
     public MainActivity() {
@@ -122,7 +145,7 @@ public class MainActivity extends RosActivity{
 
 ```
 
-## Add a node class
+### Add a node class
 
 ```java
 public class ExampleNode implements AbstractNodeMain {
@@ -150,7 +173,7 @@ public class ExampleNode implements AbstractNodeMain {
 
 ```
 
-## Generate a instanse of the node class
+### Generate a instanse of the node class
 
 ```java
 public class MainActivity extends RosActivity{
@@ -170,6 +193,7 @@ public class MainActivity extends RosActivity{
 ```
 
 ## References
+[ROS wiki - rosjava](http://wiki.ros.org/rosjava)  
 [ROS wiki - ROS Development Environment](http://wiki.ros.org/android/Tutorials/hydro/Installation%20-%20Ros%20Development%20Environment)  
 [ROS wiki - Android Studio Development Environment](http://wiki.ros.org/android/Tutorials/hydro/Installation%20-%20Android%20Studio%20Development%20Environment)  
 [GitHub rosjava_core - Latest official documentation](http://rosjava.github.io/rosjava_core/latest/index.html)  
