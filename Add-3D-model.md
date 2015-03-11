@@ -90,7 +90,7 @@ Blender >  push 5 to set User Ortho and shift + 1 button
 1
 Set Origin
 
-* Type > Origin to Geometry
+* Type > Geometry to Origin 
 * Center > Bounds Center
 
 Locationをメモ(x->-x,y->z,z->y)した後0に変更
