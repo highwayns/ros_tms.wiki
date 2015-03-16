@@ -95,7 +95,7 @@ Set Origin
 
 Locationをメモ(x->-x,y->z,z->y)した後0に変更
 
-* x=90, y=180
+* x=90, z=180
 
 Exportで保存
 
