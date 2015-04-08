@@ -106,7 +106,7 @@ alias cm='cd ~/catkin_ws && catkin_make'
 
 # Set ROS Network 
 export ROS_MASTER_URI=http://192.168.4.170:11311 
-export ROS_IP=YOUR_IP 
+export ROS_HOSTNAME=YOUR_IP 
 
 ###################### 
 ## USER SETTING END ## 
