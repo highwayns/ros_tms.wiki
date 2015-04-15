@@ -1,13 +1,15 @@
 # ROS-TMS
-* version : v3.3.4
+* version : v3.4.2
 * license : BSD License
 * git tag v3.1.4 808633ca2 / v3.0.0 e3b481e9c
-* date : 2014.10.12 (since 2012.5.1 ROS-TMS / since 2005.11.1 TMS)
+* date : 2015.04.15 (since 2012.05.01 ROS-TMS / since 2005.11.01 TMS)
 * director :
 
  Prof. Ryo Kurazume, Assistant Prof. Tokuo Tsuji
 
 * developer :
+
+ 2015 : Yoonseok Pyo, Masatomo Onishi, Yuta Watanabe, Akio Shigekane, Tokuo Tsuji
 
  2014 : Yoonseok Pyo, Yuka Hashiguchi, Tetsuro Oishi, Kazuya Suginohara, Kazuto Nakashima, Yuta Watanabe, Daisuke Inada, Akio Shigekane, Tokuo Tsuji, Omar Alaoui
 
