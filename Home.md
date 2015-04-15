@@ -1,7 +1,7 @@
 # ROS-TMS
 * version : v3.4.2
 * license : BSD License
-* git tag v3.4.2 81d1bececa5a7903ee809f7e077519d99632b4cb / v3.1.4 808633ca2 / v3.0.0 e3b481e9c
+* releases(tag) https://github.com/irvs/ros_tms/releases
 * date : 2015.04.15 (since 2012.05.01 ROS-TMS / since 2005.11.01 TMS)
 * director :
 
