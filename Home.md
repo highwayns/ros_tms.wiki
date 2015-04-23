@@ -39,13 +39,14 @@
 # How to run  the ROS-TMS packages
 * [run_ros_tms](run_ros_tms)
 
-# ROS-TMS meta-package information
+# ROS-TMS packages information
 * meta-package : 1
-* package : 52
-* node : 93
-* lib for cnoid : 6
-* messages : 43
-* services : 70 
+* group : 11
+* package : 73
+* node : 151
+* library for choreonid : 8
+* messages : 58
+* services : 81 
 
 ```
 rospack list-names | grep tms
