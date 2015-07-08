@@ -2,7 +2,7 @@
 
 * Linear actuator ↔ EZ Drive (controller) ↔ mbed (uc) ↔ Network (RPC HTTP SERVER) ↔ ROS Service 
 
-* Http Addr. = 192.168.4.181
+* Http Addr. = 192.168.4.239
 
 # How to control the refrigerator's door (method 1)
 
@@ -29,9 +29,10 @@ int32 result     // 0: failure, 1: Success
 
 1.Open the web browser in PC or smartphone.
 
-2.Input the Addr. "http://192.168.4.181/autodoor.htm".
+2.Input the Addr. "http://192.168.4.239/autodoor.htm".
 
 3.Click the button.
 
 [[images/autodoor.png]]
 [[images/autodoor1.png]]
+* IP address on picture is no longer used.
