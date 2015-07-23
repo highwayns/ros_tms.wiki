@@ -3,7 +3,7 @@ ROS-TMS
 * [Installation](install)
 * [Installation(server)](ros_tms-server)
 * [Run ROS-TMS](run-ros_tms)
-* [Environmental models in rviz](environmental_models_in_rviz)
+* [Environmental models](environmental_models_in_rviz)
 
 Messages of ROS-TMS
 * [tms_msg](tms_msg)
