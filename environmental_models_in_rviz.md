@@ -3,7 +3,7 @@
 View the B-Sen room
 
 ```sh
-roslaunch bsen_description environment.launch
+roslaunch environment_description environment.launch
 rosrun joint_state_publisher joint_state_publisher
 ```
 
