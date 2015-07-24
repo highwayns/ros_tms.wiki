@@ -1,14 +1,16 @@
-# Prepare 
+# Prepare Portable[equipped with URG-04LX-UG01]
 
-# Run urg node
-1.start node(maybe you'll be asked to type password)
+[[images/portable.png|width=100px]]
+
+# Run urg_node
+1.start runnning urg_node on each three portables
 ```sh
-rosrun tms_ss_vs heartrate.py
+roslaunch tms_ss_pot pot_urg.launch 
 ```
 
-# Run mindwave sensor node
-1. connect MindWaveMoblie in GUI
-2. now you have to do is only starting node
+# Run human_tracker_node 
+1. start running human_trakcer_node 
+2. before runnninng confirm three potables connect(if not laserpoints, not start) 
 ```sh
-rosrun tms_ss_vs heartrate.py
+rosrun tms_ss_pot urg_tracker
 ```
