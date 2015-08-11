@@ -1,6 +1,6 @@
 # Commands
 
-View the B-Sen room in RViz
+## View the B-Sen room in RViz
 
 ```sh
 roslaunch environment_description environment.launch
@@ -31,13 +31,13 @@ rosrun tms_db_manager tms_db_manager
 roslaunch environment_gazebo environment_world.launch
 ```
 
-View the B-Sen room with the SmartPal V
+## View the B-Sen room with the SmartPal V
 
 ```sh
 roslaunch smartpal5_description smartpal5_visualisation_with_environment.launch
 ```
 
-View the SmartPal V model
+## View the SmartPal V model
 
 ```sh
 smartpal5_description smartpal5_visualisation.launch
