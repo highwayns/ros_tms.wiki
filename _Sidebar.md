@@ -4,6 +4,7 @@ ROS-TMS
 * [Installation(server)](ros_tms-server)
 * [Run ROS-TMS](run-ros_tms)
 * [Environmental models](environmental_models_in_rviz_gazebo)
+* [Commands](commands)
 
 Messages of ROS-TMS
 * [tms_msg](tms_msg)
