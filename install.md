@@ -143,6 +143,8 @@ cat ~/.ssh/id_rsa.pub
 ssh-add ~/.ssh/id_rsa
 ```
 
+https://github.com/settings/ssh
+
 :high_voltage_sign: Use it if you used private PC.
 ```sh
 cd ~/catkin_ws/src/
