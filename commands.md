@@ -10,9 +10,9 @@ roslaunch rostms_description robots.launch --screen
 ```
 
 ```sh
-roslaunch environment_description environment.launch
 rosrun joint_state_publisher joint_state_publisher
 ```
+
 ## run roscore
 
 ```
@@ -35,7 +35,7 @@ rosrun tms_db_manager tms_db_manager
 
 ## View the B-Sen room in Gaezebo
 ```sh
-roslaunch environment_gazebo environment_world.launch
+roslaunch rostms_gazebo all_components.launch 
 ```
 
 ## View the B-Sen room with the SmartPal V
