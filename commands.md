@@ -3,6 +3,10 @@
 ## View the B-Sen room in RViz
 
 ```sh
+roslaunch rostms_description all_components.launch
+```
+
+```sh
 roslaunch environment_description environment.launch
 rosrun joint_state_publisher joint_state_publisher
 ```
