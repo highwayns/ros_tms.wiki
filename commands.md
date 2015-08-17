@@ -3,8 +3,10 @@
 ## View the B-Sen room in RViz
 
 ```sh
-roslaunch rostms_description all_components.launch
-roslaunch rostms_description environments.launch
+roslaunch rostms_description all_components.launch --screen
+roslaunch rostms_description environments.launch --screen
+roslaunch rostms_description objects.launch --screen 
+roslaunch rostms_description robots.launch --screen 
 ```
 
 ```sh
