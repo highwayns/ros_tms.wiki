@@ -4,6 +4,7 @@
 
 ```sh
 roslaunch rostms_description all_components.launch
+roslaunch rostms_description environments.launch
 ```
 
 ```sh
