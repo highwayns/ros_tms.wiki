@@ -1,18 +1,5 @@
 # Commands
 
-## View the B-Sen room in RViz
-
-```sh
-roslaunch rostms_description all_components.launch --screen
-roslaunch rostms_description environments.launch --screen
-roslaunch rostms_description objects.launch --screen 
-roslaunch rostms_description robots.launch --screen 
-```
-
-```sh
-rosrun joint_state_publisher joint_state_publisher
-```
-
 ## run roscore
 
 ```
@@ -32,6 +19,27 @@ rosrun tms_db_manager tms_db_reader
 rosrun tms_db_manager tms_db_writer
 rosrun tms_db_manager tms_db_manager
 ```
+
+## View the B-Sen room in RViz
+
+```sh
+roslaunch rostms_description all_components.launch --screen
+roslaunch rostms_description environments.launch --screen
+roslaunch rostms_description objects.launch --screen 
+roslaunch rostms_description robots.launch --screen 
+```
+
+```sh
+rosrun joint_state_publisher joint_state_publisher
+```
+
+## Use the Voronoi map
+
+```sh
+rosrun tms_rp_voronoi_map tms_rp_voronoi_map
+rosrun tms_rp_path_planning tms_rp_path_planning
+```
+
 
 ## View the B-Sen room in Gaezebo
 ```sh
