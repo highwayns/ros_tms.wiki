@@ -45,6 +45,16 @@ start_pos: {x: 2000.0, y: 4000.0, z: 0.0, th: 0.0, roll: 0.0, pitch: 0.0, yaw: 0
 goal_pos: {x: 8000.0, y: 2000.0, z: 0.0, th: 0.0, roll: 0.0, pitch: 0.0, yaw: 0.0}"
 ```
 
+## MoveIt
+
+```sh
+roslaunch moveit_setup_assistant setup_assistant.launch 
+```
+
+```sh
+roslaunch smartpal5_moveit_config demo.launch
+```
+
 
 ## View the B-Sen room in Gaezebo
 ```sh
