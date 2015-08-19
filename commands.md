@@ -53,6 +53,7 @@ roslaunch moveit_setup_assistant setup_assistant.launch
 
 ```sh
 roslaunch smartpal5_moveit_config demo.launch
+rosrun moveit_commander moveit_commander_cmdline.py
 ```
 
 
