@@ -55,7 +55,8 @@ roslaunch moveit_setup_assistant setup_assistant.launch
 roslaunch smartpal5_moveit_config demo.launch
 rosrun moveit_commander moveit_commander_cmdline.py
 rosrun smartpal5_arm_navigation moveit_fk_demo.py
-rosrun smartpal5_arm_navigation moveit_ik_demo.py  
+rosrun smartpal5_arm_navigation moveit_ik_demo.py
+rosrun smartpal5_arm_navigation moveit_constraints_demo.py
 rosrun smartpal5_arm_navigation moveit_obstacles_demo.py
 rosrun smartpal5_arm_navigation moveit_pick_and_place_demo.py
 ```
