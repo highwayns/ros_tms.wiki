@@ -21,6 +21,8 @@ bind_ip = 127.0.0.1 → bind_ip = 0.0.0.0　
 ```sh
 HOSTNAME=ros-tms-server roslaunch mongodb_store mongodb_store.launch db_path:=/home/rts/mongodb_store port:=62345
 ```
+### web browser 
+http://rt:63345/
 
 # ROS-TMS Database Tables
 
