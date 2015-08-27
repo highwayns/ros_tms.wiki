@@ -3,14 +3,24 @@
 ## Setting
 
 ```sh
+$ sudo vi /etc/hostname
+ros-tms-server
+ 
+$ sudo vi /etc/hosts
+127.0.1.1 ros-tms-server
+
+$ sudo reboot
+```
+
+```sh
 mkdir ~/mongodb_store
 sudo gedit /etc/mongodb.conf
 ```
 
 ```sh
 rosparam set mongodb_port 62345
-rosparam set mongodb_host rt
-rosrun mongodb_store mongodb_server.py _database_path:=/home/rt/mongodb_store
+rosparam set mongodb_host ros-tms-server
+rosrun mongodb_store mongodb_server.py _database_path:=/home/ros-tms-server/mongodb_store
 ```
 
 # ROS-TMS Database Tables
