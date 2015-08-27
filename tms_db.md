@@ -19,9 +19,7 @@ bind_ip = 127.0.0.1 → bind_ip = 0.0.0.0　
 ```
 
 ```sh
-rosparam set mongodb_port 62345
-rosparam set mongodb_host ros-tms-server
-rosrun mongodb_store mongodb_server.py _database_path:=/home/ros-tms-server/mongodb_store
+HOSTNAME=ros-tms-server roslaunch mongodb_store mongodb_store.launch db_path:=/home/rts/mongodb_store port:=62345
 ```
 
 # ROS-TMS Database Tables
