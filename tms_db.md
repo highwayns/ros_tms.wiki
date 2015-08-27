@@ -1,3 +1,11 @@
+# ROS-TMS Database (mongodb)
+
+## Setting
+
+```sh
+sudo gedit /etc/mongodb.conf
+```
+
 # ROS-TMS Database Tables
 
 | table name | type | explanation |
