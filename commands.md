@@ -41,8 +41,8 @@ rosrun tms_rp_path_planning tms_rp_path_planning
 
 
 rosservice call /rps_voronoi_path_planning "robot_id: 2003
-start_pos: {x: 2000.0, y: 4000.0, z: 0.0, th: 0.0, roll: 0.0, pitch: 0.0, yaw: 0.0}
-goal_pos: {x: 8000.0, y: 2000.0, z: 0.0, th: 0.0, roll: 0.0, pitch: 0.0, yaw: 0.0}"
+start_pos: {x: 2.0, y: 4.0, z: 0.0, th: 0.0, roll: 0.0, pitch: 0.0, yaw: 0.0}
+goal_pos: {x: 8.0, y: 2.0, z: 0.0, th: 0.0, roll: 0.0, pitch: 0.0, yaw: 0.0}"
 ```
 
 ## MoveIt
