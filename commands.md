@@ -67,16 +67,10 @@ rosrun smartpal5_arm_navigation moveit_pick_and_place_demo.py
 roslaunch rostms_gazebo all_components.launch 
 ```
 
-## View the B-Sen room with the SmartPal V
-
-```sh
-roslaunch smartpal5_description smartpal5_visualisation_with_environment.launch
-```
-
 ## View the SmartPal V model
 
 ```sh
-smartpal5_description smartpal5_visualisation.launch
+smartpal5_description smartpal5_visualization.launch
 ```
 
 ```sh
