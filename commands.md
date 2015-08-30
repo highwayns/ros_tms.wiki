@@ -35,7 +35,7 @@ rosrun tms_db_state_publisher tms_db_state_publisher
 or
 
 ```sh
-rosrun joint_state_publisher joint_state_publisher
+rosrun joint_state_publisher joint_state_publisher _use_gui:=true
 ```
 
 ## Use the Voronoi map
