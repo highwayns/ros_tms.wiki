@@ -28,6 +28,11 @@ roslaunch rostms_description environments.launch --screen
 roslaunch rostms_description objects.launch --screen 
 roslaunch rostms_description robots.launch --screen 
 ```
+```sh
+rosrun tms_db_state_publisher tms_db_state_publisher
+```
+
+or
 
 ```sh
 rosrun joint_state_publisher joint_state_publisher
