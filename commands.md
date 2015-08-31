@@ -50,6 +50,19 @@ start_pos: {x: 2.0, y: 4.0, z: 0.0, th: 0.0, roll: 0.0, pitch: 0.0, yaw: 0.0}
 goal_pos: {x: 8.0, y: 2.0, z: 0.0, th: 0.0, roll: 0.0, pitch: 0.0, yaw: 0.0}"
 ```
 
+## XACRO to URDF
+
+```sh
+rosrun xacro xacro.py smartpal5.urdf.xacro > smartpal5.urdf
+check_urdf smartpal5.urdf | less
+urdf_to_graphiz smartpal5.urdf
+```
+
+
+```sh
+roslaunch moveit_setup_assistant setup_assistant.launch 
+```
+
 ## MoveIt
 
 ```sh
