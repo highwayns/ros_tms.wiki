@@ -77,6 +77,8 @@ rosrun smartpal5_arm_navigation moveit_pick_and_place_demo.py
 
 ```sh
 roslaunch rostms_moveit_config demo_for_rostms.launch
+rosrun smartpal5_arm_navigation moveit_fk_demo.py
+rosrun smartpal5_arm_navigation moveit_ik_demo_in_changed_pose.py 
 ```
 
 ## View the B-Sen room in Gaezebo
