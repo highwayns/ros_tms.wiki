@@ -20,6 +20,13 @@ rosrun tms_db_manager tms_db_writer
 rosrun tms_db_manager tms_db_manager
 ```
 
+## View the B-Sen room in RViz (moveit)
+
+```sh
+roslaunch rostms_bringup rostms.launch
+roslaunch rostms_bringup moveit.launch
+```
+
 ## View the B-Sen room in RViz
 
 ```sh
