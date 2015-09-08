@@ -1,5 +1,30 @@
 # ROS-TMS Database (mongodb)
 
+## Dump
+```sh
+roscd tms_db_manager/json/
+rm -r dump/
+mongodump --host localhost --port 27017 --out dump/
+```
+
+## Store
+```sh
+roscd tms_db_manager/json/
+mongorestore --host localhost --port 27017 dump/
+```
+
+## Export
+```sh
+roscd tms_db_manager/json/
+mongoexport --db rostmsdb --collection default_data --out default_data.json
+```
+
+## Import
+```sh
+roscd tms_db_manager/json/
+mongoimport --db rostmsdb --collection default_data --file default_data.json
+```
+
 ## Setting
 
 ```sh
