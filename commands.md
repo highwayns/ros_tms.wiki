@@ -9,7 +9,7 @@ roscore
 ## run db manager nodes
 
 ```sh
-roslaunch tms_db_manager tms_db_manager.launch 
+roslaunch tms_db_manager tms_db_manager.launch --screen
 ```
 
 ```sh
