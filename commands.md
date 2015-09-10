@@ -12,12 +12,11 @@ roscore
 roslaunch tms_db_manager tms_db_manager.launch 
 ```
 
-or
-
 ```sh
-rosrun tms_db_manager tms_db_reader
-rosrun tms_db_manager tms_db_writer
-rosrun tms_db_manager tms_db_manager
+rosrun tms_db_manager tms_db_writer.py
+rosrun tms_db_manager tms_db_reader.py
+rosrun tms_db_manager tms_db_publisher.py
+rosrun tms_db_manager tms_db_backuper.py
 ```
 
 ## View the B-Sen room in RViz (moveit)
