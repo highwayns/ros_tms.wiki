@@ -1,5 +1,25 @@
 # ROS-TMS Database (mongodb)
 
+## tms_db_manager package
+
+```sh
+roslaunch tms_db_manager tms_db_manager.launch 
+```
+
+```sh
+rosrun tms_db_manager tms_db_writer.py
+rosrun tms_db_manager tms_db_reader.py
+rosrun tms_db_manager tms_db_publisher.py
+rosrun tms_db_manager tms_db_backuper.py
+```
+
+
+## If you want to use mysql:
+
+```sh
+roslaunch tms_db_manager tms_db_manager.launch is_mongodb:=false
+```
+
 ## Dump
 ```sh
 roscd tms_db_manager/json/
@@ -25,32 +45,11 @@ roscd tms_db_manager/json/
 mongoimport --db rostmsdb --collection default_data --file default_data.json
 ```
 
-## Setting
+## web browser 
+http://localhost:27017/
 
-```sh
-$ sudo vi /etc/hostname
-ros-tms-server
- 
-$ sudo vi /etc/hosts
-127.0.1.1 ros-tms-server
-
-$ sudo reboot
-```
-
-```sh
-mkdir ~/mongodb_store
-sudo gedit /etc/mongodb.conf
-bind_ip = 127.0.0.1 → bind_ip = 0.0.0.0　
-```
-
-```sh
-HOSTNAME=ros-tms-server roslaunch mongodb_store mongodb_store.launch db_path:=/home/rts/mongodb_store port:=62345
-```
-### mongo CLI
-mongo ros-tms-server:62345/mongodb_store
-
-### web browser 
-http://ros-tms-server:63345/
+## GUI Tool
+http://robomongo.org/
 
 # ROS-TMS Database Tables
 
