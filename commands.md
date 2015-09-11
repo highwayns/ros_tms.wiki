@@ -56,6 +56,19 @@ start_pos: {x: 2.0, y: 4.0, z: 0.0, th: 0.0, roll: 0.0, pitch: 0.0, yaw: 0.0}
 goal_pos: {x: 8.0, y: 2.0, z: 0.0, th: 0.0, roll: 0.0, pitch: 0.0, yaw: 0.0}"
 ```
 
+## TS
+
+```sh
+rosrun tms_ts_ts ts_master
+rosrun tms_ts_subtask tms_ts_subtask 
+rosrun smach_viewer smach_viewer.py
+```
+
+```sh
+rosservice call /tms_ts_master "{rostime: 0, task_id: 8005, robot_id: 2003, object_id: 7001, user_id: 0, place_id: 5001, priority: 0}"
+```
+
+
 ## XACRO to URDF
 
 ```sh
