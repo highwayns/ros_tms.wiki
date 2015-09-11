@@ -2,7 +2,7 @@
 
 ## run roscore
 
-```
+```sh
 roscore
 ```
 
