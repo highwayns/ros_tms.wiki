@@ -64,6 +64,12 @@ rosrun tms_ts_subtask tms_ts_subtask
 rosrun smach_viewer smach_viewer.py
 ```
 
+## RC
+```sh
+rosrun tms_rc_smartpal_virtual_control smartpal_virtual_control
+```
+
+## Example
 ```sh
 rosservice call /tms_ts_master "{rostime: 0, task_id: 8005, robot_id: 2003, object_id: 6015, user_id: 0, place_id: 0, priority: 0}"
 ```
