@@ -64,6 +64,10 @@ goal_pos: {x: 8.0, y: 2.0, z: 0.0, th: 0.0, roll: 0.0, pitch: 0.0, yaw: 0.0}"
 ## TS
 
 ```sh
+roslaunch tms_ts_ts task_scheduler.launch --screen
+```
+or
+```sh
 rosrun tms_ts_ts ts_master
 rosrun tms_ts_subtask tms_ts_subtask 
 rosrun smach_viewer smach_viewer.py
