@@ -36,13 +36,15 @@ mongorestore --host localhost --port 27017 dump/
 ## Export
 ```sh
 roscd tms_db_manager/json/
-mongoexport --db rostmsdb --collection default_data --out default_data.json
+mongoexport --db rostmsdb --collection default --out default.json
+mongoexport --db rostmsdb --collection now --out now.json
 ```
 
 ## Import
 ```sh
 roscd tms_db_manager/json/
-mongoimport --db rostmsdb --collection default_data --file default_data.json
+mongoimport --db rostmsdb --collection default --file default.json
+mongoimport --db rostmsdb --collection now --file now.json
 ```
 
 ## web browser 
