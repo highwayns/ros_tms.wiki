@@ -22,9 +22,16 @@ rosrun tms_db_manager tms_db_backuper.py
 ## View the B-Sen room in RViz (moveit)
 
 ```sh
+roslaunch rostms_bringup rostms_with_moveit.launch
+```
+
+or
+
+```sh
 roslaunch rostms_bringup rostms.launch
 roslaunch rostms_bringup moveit.launch
 ```
+
 
 ## View the B-Sen room in RViz
 
