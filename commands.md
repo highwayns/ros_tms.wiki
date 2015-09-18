@@ -136,7 +136,7 @@ roslaunch rostms_gazebo all_components.launch
 ## View the SmartPal V model
 
 ```sh
-smartpal5_description smartpal5_visualization.launch
+roslaunch smartpal5_description smartpal5_visualization.launch
 ```
 
 ```sh
