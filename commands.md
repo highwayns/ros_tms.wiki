@@ -133,6 +133,11 @@ rosrun smartpal5_arm_navigation moveit_ik_demo_in_changed_pose.py
 roslaunch rostms_gazebo all_components.launch 
 ```
 
+## View the SmartPal5 in Gaezebo
+```sh
+roslaunch smartpal5_gazebo smartpal_gazebo.launch
+```
+
 ## View the SmartPal V model
 
 ```sh
