@@ -1,5 +1,9 @@
 # ROS-TMS Database (mongodb)
 
+## mongodb version
+db version >= mongodb 2.4.9 
+tool version >= pymongo 2.6.3
+
 ## tms_db_manager package
 
 ```sh
