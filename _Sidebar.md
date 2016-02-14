@@ -1,8 +1,6 @@
 ROS-TMS
 * [Introduction of ROS-TMS](home)
 * [Installation](install)
-* [Run ROS-TMS](run-ros_tms)
-* [Environmental models](environmental_models_in_rviz_gazebo)
 * [Commands](commands)
 
 Messages of ROS-TMS
