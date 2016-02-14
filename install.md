@@ -90,11 +90,6 @@ alias agi='sudo apt-get install'
 alias m='make -j4 -l4'  
 alias gs='git status'  
 alias gp='git pull'
-alias catkin_eclipse='catkin_make --force-cmake -G"Eclipse CDT4 - Unix Makefiles"'
-
-# Set Choreonoid 
-export PATH=$PATH:$HOME/choreonoid/bin 
-export PATH=$PATH:/opt/eclipse
 
 # Set ROS Indigo
 source /opt/ros/indigo/setup.bash 
@@ -169,40 +164,7 @@ cd ~/catkin_ws/src/ros_tms/dependency
 ./install_dependencies_pkg.sh
 ```
 
-# 5. Install the [choreonoid 1.4](http://choreonoid.org/) and [graspPlugin](http://choreonoid.org/GraspPlugin/i/en)
-
-
-### 5.1 Install the [choreonoid 1.4](http://choreonoid.org/)
-
-```sh
-cd ~/
-wget http://choreonoid.org/_downloads/choreonoid-1.4.0.zip
-unzip choreonoid-1.4.0.zip -d ~/
-mv ~/choreonoid-1.4.0 ~/choreonoid
-```
-
-### 5.2 Install the [graspPlugin](http://choreonoid.org/GraspPlugin/i/en)
-
-```sh
-cd ~/
-wget http://choreonoid.org/GraspPlugin/i/sites/default/files/graspPlugin-1.4-ros-tms.zip
-unzip graspPlugin-1.4-ros-tms.zip -d ~/choreonoid/extplugin
-```
-
-### 5.3 make the choreonoid and graspPlugin
-
-```sh
-cd ~/choreonoid
-ccmake .
-// Press "c" button.
-// Change below option
-// GRASP_PLUGINS	Grasp;PRM
-// Press "c" button, twice
-// Press "g" button.
-make (or add option like "make -j4 -l4")
-```
-
-# 6. Install the [ARIA lib](http://robots.mobilerobots.com/wiki/ARIA)
+# 5. Install the [ARIA lib](http://robots.mobilerobots.com/wiki/ARIA)
 
 ```sh
 cd ~/
@@ -210,7 +172,7 @@ wget http://robots.mobilerobots.com/ARIA/download/current/libaria_2.8.1+ubuntu12
 sudo dpkg -i libaria_2.8.1+ubuntu12+gcc4.6_amd64.deb
 ```
 
-# 7. Run the catkin_make
+# 6. Run the catkin_make
 
 ```sh
 cd ~/catkin_ws/ && catkin_make
@@ -223,11 +185,3 @@ cd ~/catkin_ws/
 catkin_make --pkg PKGNAME
 ```
 
-# 8. Final check: run the choreonoid
-
-```sh
-cd ~/choreonoid
-bin/choreonoid 
-```
-
-[[images/140717scene.png]]
