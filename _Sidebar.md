@@ -1,5 +1,5 @@
 ROS-TMS
-* [Introduction of ROS-TMS](home)
+* [Introduction](home)
 * [Installation](install)
 * [Commands](commands)
 
