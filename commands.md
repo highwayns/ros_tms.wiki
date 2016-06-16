@@ -159,3 +159,21 @@ rosservice call /rps_voronoi_path_planning "robot_id: 2003
 start_pos: {x: 2000.0, y: 4000.0, z: 0.0, th: 0.0, roll: 0.0, pitch: 0.0, yaw: 0.0}
 goal_pos: {x: 8000.0, y: 2000.0, z: 0.0, th: 0.0, roll: 0.0, pitch: 0.0, yaw: 0.0}"
 ```
+
+## Prepare to run task
+```sh
+roscore
+roslaunch tms_db_manager tms_db_manager.launch
+rosrun tms_ss_vicon vicon_stream
+roslaunch rostms_bringup rostms_with_moveit.launch
+roslaunch tms_rp_voronoi_map voronoi.launch
+roslaunch tms_ts_ts task_scheduler.launch
+
+(smartpalV Simulation)
+rosrun tms_rc_smartpal_virtual_control smartpal_virtual_control
+roslaunch smartpal5_arm_navigation subtask.launch
+
+(smartpalV Real)
+rosrun tms_rc_smartpal_control smartpal_control
+roslaunch smartpal5_arm_navigation subtask.launch
+```
