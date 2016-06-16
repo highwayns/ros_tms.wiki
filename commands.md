@@ -180,5 +180,7 @@ roslaunch smartpal5_arm_navigation subtask.launch
 
 ## Run task
 send command from Andloid application "tms_ur_commander"
+
 or
+
 rosservice call /tms_ts_master "{rostime:0,task_id:8001,robot_id:2003,object_id:7001,user_id:1002,place_id:0,priority:0}"
