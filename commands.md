@@ -128,7 +128,7 @@ rosrun smartpal5_arm_navigation moveit_fk_demo.py
 rosrun smartpal5_arm_navigation moveit_ik_demo_in_changed_pose.py 
 ```
 
-## View the B-Sen room in Gaezebo
+## View the B-Sen room in Gazebo
 ```sh
 roslaunch rostms_gazebo all_components.launch 
 ```
@@ -137,7 +137,7 @@ roslaunch rostms_gazebo all_components.launch
 rosrun smartpal5_gazebo demo.py
 ```
 
-## View the SmartPal5 in Gaezebo
+## View the SmartPal5 in Gazebo
 ```sh
 roslaunch smartpal5_gazebo smartpal_gazebo.launch
 ```
