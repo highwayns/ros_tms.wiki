@@ -85,7 +85,7 @@ dependencies {
 Add packagingOptions (license)
 
 ```groovy
-packagingOptions {
+android.packagingOptions {
       exclude 'META-INF/LICENSE.txt'
       exclude 'META-INF/NOTICE.txt'
 }
