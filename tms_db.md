@@ -14,14 +14,13 @@ roslaunch tms_db_manager tms_db_manager.launch
 rosrun tms_db_manager tms_db_writer.py
 rosrun tms_db_manager tms_db_reader.py
 rosrun tms_db_manager tms_db_publisher.py
-rosrun tms_db_manager tms_db_backuper.py
 ```
 
 
-## If you want to use mysql:
+## If you want to backup:
 
 ```sh
-roslaunch tms_db_manager tms_db_manager.launch is_mongodb:=false
+roslaunch tms_db_manager tms_db_manager.launch is_backup:=true
 ```
 
 ## Dump
