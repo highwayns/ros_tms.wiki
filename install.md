@@ -26,7 +26,7 @@ sudo apt-get install chrony
 2) Setup sync NTP
 
 ```sh
-sudo ntpdate ntp.ubuntu.com
+sudo ntpdate ntp.nict.jp
 ```
 
 # 2. Install the ROS
