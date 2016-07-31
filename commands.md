@@ -51,6 +51,12 @@ or
 rosrun joint_state_publisher joint_state_publisher _use_gui:=true
 ```
 
+## View the 928 room
+```sh
+roslaunch rostms_description environments_928.launch 
+
+```
+
 ## Use the Voronoi map
 
 ```sh
