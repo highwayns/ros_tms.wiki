@@ -10,7 +10,7 @@ Generated .apk files are available at /ros_tms/tms_ur/tms_ur_demo/tms_ur_demo_cl
 Refer to this [link](https://github.com/irvs/ros_tms/wiki/tms_ur_gaze#11-import-the-project-to-android-studio).
 
 ## 2. Usage 
-*Note: Assume that ref_demo servive is active, or the apps just performs voice recognition.*
+*Note: Assume that ref_demo service is active, or the apps just performs voice recognition.*
 
 ### Start the apps
 Touch the icon named **"TmsUrDemo"**.
